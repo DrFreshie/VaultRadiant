@@ -1,0 +1,62 @@
+%! TeX program = lualatex
+% Byg i Neovim med <localleader>ll (:VimtexCompile).
+% PDF'en bygges i samme mappe som denne fil.
+\documentclass[11pt,a4paper]{article}
+\usepackage[danish]{babel}
+\usepackage{fontspec}
+\usepackage[margin=25mm]{geometry}
+\usepackage{pdfpages}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Kernetekster — Engelsk C — 8P88en},pdfauthor={Anders Ravnholt Thaysen}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.6em}
+\newcommand{\tekst}[2]{%
+  \includepdf[pages=-,pagecommand={},addtotoc={1,subsection,2,{#1},tekst-\thetekstnummer}]{../../../../../materials/#2}%
+  \stepcounter{tekstnummer}%
+}
+\newcounter{tekstnummer}
+\setcounter{tekstnummer}{1}
+\setcounter{secnumdepth}{0}
+\begin{document}
+\begin{titlepage}
+\vspace*{2cm}
+{\Huge\bfseries Kernetekster\par}
+\bigskip
+{\Large Engelsk C — 8P88en\par}
+\bigskip
+Frederiksberg VUC \& STX\par
+Undervisningsbeskrivelse: december 2026
+\vfill
+Følgende "tekster" er også kernestof, men er ikke med i denne samling.
+\begin{itemize}
+\item \textit{What Remains of Edith Finch?} (videospil).
+\item \textit{The King's Speech} (film).
+\item \textit{Black Mirror: Be Right Back}, S02E01 (tv).
+\item Tillie Walden: \textit{On a Sunbeam} (graphic novel, uddrag).
+\item \textit{The Mandalorian}, S01E01 (tv).
+\end{itemize}
+
+\end{titlepage}
+\setcounter{page}{2}
+\tableofcontents
+\clearpage
+\phantomsection
+\addcontentsline{toc}{section}{Forløb 1: Identity}
+\tekst{Paul Laurence Dunbar: We Wear the Mask}{We_Wear_the_Mask/We_Wear_the_Mask.pdf}
+\tekst{Emily Esfahani Smith: The Two Kinds of Stories We Tell Ourselves}{The_two_kinds_of_stories_we_tell_ourselves/The_two_kinds_of_stories_we_tell_ourselves.pdf}
+\tekst{Silvia de Couët: The Fly Nobody Programmed}{The_Fly_Nobody_Programmed/The_Fly_Nobody_Programmed.pdf}
+\phantomsection
+\addcontentsline{toc}{section}{Forløb 2: Voice}
+\tekst{Stephen Fry: Have You Heard of Oscar Wilde?}{Have_You_Heard_of_Oscar_Wilde/Have_You_Heard_of_Oscar_Wilde.pdf}
+\tekst{Gregory Maguire: How th'Irth Wint Rong by Hapless Joey@Homeskool.guv}{How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv.pdf}
+\tekst{Katherine Mansfield: The Doll's House}{The_Dolls_House/The_Dolls_House.pdf}
+\tekst{Jacinda Ardern: Address to the UN General Assembly (2019)}{New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf}
+\phantomsection
+\addcontentsline{toc}{section}{Forløb 3: The Future Is Written}
+\tekst{Aldous Huxley: Brave New World (kapitel 1)}{Brave_New_World/Brave_New_World.pdf}
+\tekst{T. Coraghessan Boyle: The Relive Box}{The_Relive_Box/The_Relive_box.pdf}
+\tekst{Jo Harkin: Tell Me an Ending (uddrag)}{Tell_Me_an_Ending/Tell_Me_an_Ending.pdf}
+\tekst{Louisa Hall: How We Feel About Robots That Feel}{How_We_Feel_About_Robots/How_We_Feel_About_Robots.pdf}
+\tekst{George W. Bush: Remarks on US Space Policy (14.01.2004)}{Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf}
+\tekst{Tim Dudenhoefer: Settled In}{Settled_In/Settled_In.pdf}
+\end{document}

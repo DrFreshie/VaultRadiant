@@ -1,0 +1,1877 @@
+This is LuaHBTeX, Version 1.24.0 (TeX Live 2026)  (format=lualatex 2026.8.29)  30 NOV 2026 11:34
+ restricted system commands enabled.
+ file:line:error style messages enabled.
+**kernetekster_8P88en.tex
+(./kernetekster_8P88en.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2026-01-19>
+Lua module: luaotfload 2024-12-03 v3.29 Lua based OpenType font support
+Lua module: lualibs 2023-07-13 v2.76 ConTeXt Lua standard libraries.
+Lua module: lualibs-extended 2023-07-13 v2.76 ConTeXt Lua libraries -- extended collection.
+luaotfload | conf : Root cache directory is "/Users/andersthaysen/Library/texlive/2026basic/texmf-var/luatex-cache/generic/names".
+luaotfload | init : Loading fontloader "fontloader-2023-12-28.lua" from kpse-resolved path "/usr/local/texlive/2026basic/texmf-dist/tex/luatex/luaotfload/fontloader-2023-12-28.lua".
+Lua-only attribute luaotfload@noligature = 1
+luaotfload | init : Context OpenType loader version 3.134
+Inserting `luaotfload.node_processor' in `pre_linebreak_filter'.
+Inserting `luaotfload.node_processor' in `hpack_filter'.
+Inserting `luaotfload.glyph_stream' in `glyph_stream_provider'.
+Inserting `luaotfload.define_font' in `define_font'.
+Lua-only attribute luaotfload_color_attribute = 2
+luaotfload | conf : Root cache directory is "/Users/andersthaysen/Library/texlive/2026basic/texmf-var/luatex-cache/generic/names".
+Inserting `luaotfload.harf.strip_prefix' in `find_opentype_file'.
+Inserting `luaotfload.harf.strip_prefix' in `find_truetype_file'.
+Removing  `luaotfload.glyph_stream' from `glyph_stream_provider'.
+Inserting `luaotfload.harf.glyphstream' in `glyph_stream_provider'.
+Inserting `luaotfload.harf.finalize_vlist' in `post_linebreak_filter'.
+Inserting `luaotfload.harf.finalize_hlist' in `hpack_filter'.
+Inserting `luaotfload.cleanup_files' in `wrapup_run'.
+Inserting `luaotfload.harf.finalize_unicode' in `finish_pdffile'.
+Inserting `luaotfload.glyphinfo' in `glyph_info'.
+Lua-only attribute luaotfload.letterspace_done = 3
+Inserting `luaotfload.aux.set_sscale_dimens' in `luaotfload.patch_font'.
+Inserting `luaotfload.aux.set_font_index' in `luaotfload.patch_font'.
+Inserting `luaotfload.aux.patch_cambria_domh' in `luaotfload.patch_font'.
+Inserting `luaotfload.aux.fixup_fontdata' in `luaotfload.patch_font_unsafe'.
+Inserting `luaotfload.aux.set_capheight' in `luaotfload.patch_font'.
+Inserting `luaotfload.aux.set_xheight' in `luaotfload.patch_font'.
+Inserting `luaotfload.rewrite_fontname' in `luaotfload.patch_font'.
+Inserting `tracingstacklevels' in `input_level_string'. (/usr/local/texlive/2026basic/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/base/size11.clo
+File: size11.clo 2025/01/22 v1.4n Standard LaTeX file (size option)
+luaotfload | db : Font names database loaded from /Users/andersthaysen/Library/texlive/2026basic/texmf-var/luatex-cache/generic/names/luaotfload-names.luc.gz)
+\c@part=\count273
+\c@section=\count274
+\c@subsection=\count275
+\c@subsubsection=\count276
+\c@paragraph=\count277
+\c@subparagraph=\count278
+\c@figure=\count279
+\c@table=\count280
+\abovecaptionskip=\skip49
+\belowcaptionskip=\skip50
+\bibindent=\dimen147
+) (/usr/local/texlive/2026basic/texmf-dist/tex/generic/babel/babel.sty
+Package: babel 2026/02/14 v26.3 The multilingual framework for LuaLaTeX, pdfLaTeX and XeLaTeX
+ (/usr/local/texlive/2026basic/texmf-dist/tex/generic/babel/luababel.def
+\bbl@readstream=\read2
+\l@dumylang=\language2
+Package babel Info: Non-standard hyphenation setup on input line 118.
+\l@nohyphenation=\language3
+\l@basque=\language4
+\l@czech=\language5
+\l@danish=\language6
+\l@dutch=\language7
+\l@ukenglish=\language8
+\l@usenglishmax=\language9
+\l@finnish=\language10
+\l@schoolfinnish=\language11
+\l@french=\language12
+\l@german=\language13
+\l@ngerman=\language14
+\l@swissgerman=\language15
+\l@hungarian=\language16
+\l@italian=\language17
+\l@bokmal=\language18
+\l@nynorsk=\language19
+\l@polish=\language20
+\l@portuguese=\language21
+\l@spanish=\language22
+\l@swedish=\language23
+\babelcatcodetablenum=\catcodetable14
+\bbl@pattcodes=\catcodetable15
+)
+\babel@savecnt=\count281
+LaTeX Encoding Info:    Redeclaring text command \ij (encoding OT1) on input line 2078.
+LaTeX Encoding Info:    Redeclaring text command \IJ (encoding OT1) on input line 2080.
+LaTeX Encoding Info:    Redeclaring text command \ij (encoding T1) on input line 2082.
+LaTeX Encoding Info:    Redeclaring text command \IJ (encoding T1) on input line 2083.
+LaTeX Encoding Info:    Ignoring declaration for text command \ij (encoding ?) on input line 2084.
+LaTeX Encoding Info:    Ignoring declaration for text command \IJ (encoding ?) on input line 2086.
+LaTeX Encoding Info:    Ignoring declaration for text command \SS (encoding ?) on input line 2111.
+\U@D=\dimen148
+\l@unhyphenated=\language24
+ (/usr/local/texlive/2026basic/texmf-dist/tex/generic/babel/luababel.def
+\bbl@attr@locale=\attribute4
+) (/usr/local/texlive/2026basic/texmf-dist/tex/generic/babel/locale/da/babel-danish.tex)
+Package babel Info: Importing font and identification data for danish
+(babel)             from babel-da.ini. Reported on input line 4330.
+ (/usr/local/texlive/2026basic/texmf-dist/tex/generic/babel-danish/danish.ldf
+Language: danish 2021/02/06 v1.3s Danish support from the babel system
+Package babel Info: Making " an active character on input line 82.
+ (/usr/local/texlive/2026basic/texmf-dist/tex/generic/hyph-utf8/loadhyph/loadhyph-da.tex UTF-8 Danish hyphenation patterns (/usr/local/texlive/2026basic/texmf-dist/tex/generic/hyph-utf8/patterns/tex/hyph-da.tex)))) (/usr/local/texlive/2026basic/texmf-dist/tex/latex/fontspec/fontspec.sty (/usr/local/texlive/2026basic/texmf-dist/tex/latex/l3packages/xparse/xparse.sty (/usr/local/texlive/2026basic/texmf-dist/tex/latex/l3kernel/expl3.sty
+Package: expl3 2026-01-19 L3 programming layer (loader) 
+ (/usr/local/texlive/2026basic/texmf-dist/tex/latex/l3backend/l3backend-luatex.def
+File: l3backend-luatex.def 2025-10-09 L3 backend support: PDF output (LuaTeX)
+\l__color_backend_stack_int=\count282
+Inserting `l3color' in `luaotfload.parse_color'.))
+Package: xparse 2025-10-09 L3 Experimental document command parser
+)
+Package: fontspec 2025/09/29 v2.9g Font selection for XeLaTeX and LuaLaTeX
+Lua module: fontspec 2025/09/29 v2.9g Font selection for XeLaTeX and LuaLaTeX (/usr/local/texlive/2026basic/texmf-dist/tex/latex/fontspec/fontspec-luatex.sty
+Package: fontspec-luatex 2025/09/29 v2.9g Font selection for XeLaTeX and LuaLaTeX
+\l__fontspec_script_int=\count283
+\l__fontspec_language_int=\count284
+\l__fontspec_strnum_int=\count285
+\l__fontspec_tmp_int=\count286
+\l__fontspec_tmpa_int=\count287
+\l__fontspec_tmpb_int=\count288
+\l__fontspec_tmpc_int=\count289
+\l__fontspec_em_int=\count290
+\l__fontspec_emdef_int=\count291
+\l__fontspec_strong_int=\count292
+\l__fontspec_strongdef_int=\count293
+\l__fontspec_tmpa_dim=\dimen149
+\l__fontspec_tmpb_dim=\dimen150
+\l__fontspec_tmpc_dim=\dimen151
+ (/usr/local/texlive/2026basic/texmf-dist/tex/latex/base/fontenc.sty
+Package: fontenc 2025/07/18 v2.1d Standard LaTeX package
+) (/usr/local/texlive/2026basic/texmf-dist/tex/latex/fontspec/fontspec.cfg))) (/usr/local/texlive/2026basic/texmf-dist/tex/latex/geometry/geometry.sty
+Package: geometry 2020/01/02 v5.9 Page Geometry
+ (/usr/local/texlive/2026basic/texmf-dist/tex/latex/graphics/keyval.sty
+Package: keyval 2022/05/29 v1.15 key=value parser (DPC)
+\KV@toks@=\toks17
+) (/usr/local/texlive/2026basic/texmf-dist/tex/generic/iftex/ifvtex.sty
+Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
+ (/usr/local/texlive/2026basic/texmf-dist/tex/generic/iftex/iftex.sty
+Package: iftex 2024/12/12 v1.0g TeX engine tests
+))
+\Gm@cnth=\count294
+\Gm@cntv=\count295
+\c@Gm@tempcnt=\count296
+\Gm@bindingoffset=\dimen152
+\Gm@wd@mp=\dimen153
+\Gm@odd@mp=\dimen154
+\Gm@even@mp=\dimen155
+\Gm@layoutwidth=\dimen156
+\Gm@layoutheight=\dimen157
+\Gm@layouthoffset=\dimen158
+\Gm@layoutvoffset=\dimen159
+\Gm@dimlist=\toks18
+) (/usr/local/texlive/2026basic/texmf-dist/tex/latex/pdfpages/pdfpages.sty
+Package: pdfpages 2025/07/23 v0.6g Insert pages of external PDF documents (AM)
+ (/usr/local/texlive/2026basic/texmf-dist/tex/latex/base/ifthen.sty
+Package: ifthen 2024/03/16 v1.1e Standard LaTeX ifthen package (DPC)
+) (/usr/local/texlive/2026basic/texmf-dist/tex/latex/tools/calc.sty
+Package: calc 2025/03/01 v4.3b Infix arithmetic (KKT,FJ)
+\calc@Acount=\count297
+\calc@Bcount=\count298
+\calc@Adimen=\dimen160
+\calc@Bdimen=\dimen161
+\calc@Askip=\skip51
+\calc@Bskip=\skip52
+LaTeX Info: Redefining \setlength on input line 86.
+LaTeX Info: Redefining \addtolength on input line 87.
+\calc@Ccount=\count299
+\calc@Cskip=\skip53
+) (/usr/local/texlive/2026basic/texmf-dist/tex/latex/eso-pic/eso-pic.sty
+Package: eso-pic 2025/12/10 v3.0d eso-pic (RN)
+\ESO@tempdima=\dimen162
+\ESO@tempdimb=\dimen163
+ (/usr/local/texlive/2026basic/texmf-dist/tex/latex/xcolor/xcolor.sty
+Package: xcolor 2024/09/29 v3.02 LaTeX color extensions (UK)
+ (/usr/local/texlive/2026basic/texmf-dist/tex/latex/graphics-cfg/color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package xcolor Info: Driver file: luatex.def on input line 274.
+ (/usr/local/texlive/2026basic/texmf-dist/tex/latex/graphics-def/luatex.def
+File: luatex.def 2025/09/29 v1.2f Graphics/color driver for luatex
+)
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/graphics/mathcolor.ltx)
+Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1349.
+Package xcolor Info: Model `hsb' substituted by `rgb' on input line 1353.
+Package xcolor Info: Model `RGB' extended on input line 1365.
+Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1367.
+Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1368.
+Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1369.
+Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1370.
+Package xcolor Info: Model `Gray' substituted by `gray' on input line 1371.
+Package xcolor Info: Model `wave' substituted by `hsb' on input line 1372.
+)) (/usr/local/texlive/2026basic/texmf-dist/tex/latex/etoolbox/etoolbox.sty
+Package: etoolbox 2025/10/02 v2.5m e-TeX tools for LaTeX (JAW)
+\etb@tempcnta=\count300
+) (/usr/local/texlive/2026basic/texmf-dist/tex/latex/graphics/graphicx.sty
+Package: graphicx 2024/12/31 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
+ (/usr/local/texlive/2026basic/texmf-dist/tex/latex/graphics/graphics.sty
+Package: graphics 2024/08/06 v1.4g Standard LaTeX Graphics (DPC,SPQR)
+ (/usr/local/texlive/2026basic/texmf-dist/tex/latex/graphics/trig.sty
+Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
+) (/usr/local/texlive/2026basic/texmf-dist/tex/latex/graphics-cfg/graphics.cfg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: luatex.def on input line 106.
+)
+\Gin@req@height=\dimen164
+\Gin@req@width=\dimen165
+)
+\AM@pagewidth=\dimen166
+\AM@pageheight=\dimen167
+\AM@fboxrule=\dimen168
+ (/usr/local/texlive/2026basic/texmf-dist/tex/latex/pdfpages/ppluatex.def
+File: ppluatex.def 2025/07/23 v0.6g Pdfpages driver for LuaTeX (AM)
+)
+\pdfpages@includegraphics@status=\count301
+\AM@pagebox=\box53
+\AM@global@opts=\toks19
+\AM@pagecnt=\count302
+\AM@toc@title=\toks20
+\AM@lof@heading=\toks21
+\c@AM@survey=\count303
+\AM@templatesizebox=\box54
+) (/usr/local/texlive/2026basic/texmf-dist/tex/latex/hyperref/hyperref.sty
+Package: hyperref 2026-01-29 v7.01p Hypertext links for LaTeX
+ (/usr/local/texlive/2026basic/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty
+Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
+) (/usr/local/texlive/2026basic/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty
+Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
+) (/usr/local/texlive/2026basic/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
+ (/usr/local/texlive/2026basic/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty
+Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
+) (/usr/local/texlive/2026basic/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO)
+ (/usr/local/texlive/2026basic/texmf-dist/tex/generic/infwarerr/infwarerr.sty
+Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
+)
+Package pdftexcmds Info: \pdf@primitive is available.
+Package pdftexcmds Info: \pdf@ifprimitive is available.
+Package pdftexcmds Info: \pdfdraftmode found.
+\pdftexcmds@toks=\toks22
+)) (/usr/local/texlive/2026basic/texmf-dist/tex/latex/hycolor/hycolor.sty
+Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
+) (/usr/local/texlive/2026basic/texmf-dist/tex/latex/hyperref/nameref.sty
+Package: nameref 2026-01-29 v2.58 Cross-referencing by name of section
+ (/usr/local/texlive/2026basic/texmf-dist/tex/latex/refcount/refcount.sty
+Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
+) (/usr/local/texlive/2026basic/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
+Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
+ (/usr/local/texlive/2026basic/texmf-dist/tex/latex/kvoptions/kvoptions.sty
+Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
+))
+\c@section@level=\count304
+) (/usr/local/texlive/2026basic/texmf-dist/tex/generic/stringenc/stringenc.sty
+Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO)
+)
+\@linkdim=\dimen169
+\Hy@linkcounter=\count305
+\Hy@pagecounter=\count306
+ (/usr/local/texlive/2026basic/texmf-dist/tex/latex/hyperref/pd1enc.def
+File: pd1enc.def 2026-01-29 v7.01p Hyperref: PDFDocEncoding definition (HO)
+) (/usr/local/texlive/2026basic/texmf-dist/tex/generic/intcalc/intcalc.sty
+Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
+)
+\Hy@SavedSpaceFactor=\count307
+ (/usr/local/texlive/2026basic/texmf-dist/tex/latex/hyperref/puenc.def
+File: puenc.def 2026-01-29 v7.01p Hyperref: PDF Unicode definition (HO)
+)
+Package hyperref Info: Hyper figures OFF on input line 4201.
+Package hyperref Info: Link nesting OFF on input line 4206.
+Package hyperref Info: Hyper index ON on input line 4209.
+Package hyperref Info: Plain pages OFF on input line 4216.
+Package hyperref Info: Backreferencing OFF on input line 4221.
+Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
+Package hyperref Info: Bookmarks ON on input line 4468.
+\c@Hy@tempcnt=\count308
+ (/usr/local/texlive/2026basic/texmf-dist/tex/latex/url/url.sty
+\Urlmuskip=\muskip17
+Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
+)
+LaTeX Info: Redefining \url on input line 4807.
+\XeTeXLinkMargin=\dimen170
+ (/usr/local/texlive/2026basic/texmf-dist/tex/generic/bitset/bitset.sty
+Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
+ (/usr/local/texlive/2026basic/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty
+Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO)
+))
+\Fld@menulength=\count309
+\Field@Width=\dimen171
+\Fld@charsize=\dimen172
+Package hyperref Info: Hyper figures OFF on input line 6084.
+Package hyperref Info: Link nesting OFF on input line 6089.
+Package hyperref Info: Hyper index ON on input line 6092.
+Package hyperref Info: backreferencing OFF on input line 6099.
+Package hyperref Info: Link coloring OFF on input line 6104.
+Package hyperref Info: Link coloring with OCG OFF on input line 6109.
+Package hyperref Info: PDF/A mode OFF on input line 6114.
+\Hy@abspage=\count310
+\c@Item=\count311
+\c@Hfootnote=\count312
+)
+Package hyperref Info: Driver (autodetected): hluatex.
+
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/hyperref/hluatex.def
+File: hluatex.def 2026-01-29 v7.01p Hyperref driver for luaTeX
+\Fld@listcount=\count313
+\c@bookmark@seq@number=\count314
+ (/usr/local/texlive/2026basic/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+Package: rerunfilecheck 2025-06-21 v1.11 Rerun checks for auxiliary files (HO)
+ (/usr/local/texlive/2026basic/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty
+Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
+)
+Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 284.
+)
+\Hy@SectionHShift=\skip54
+)
+\c@tekstnummer=\count315
+ (./kernetekster_8P88en.aux
+Package babel Info: 'danish' activates 'danish' shorthands.
+(babel)             Reported on input line 8.
+)
+\openout1 = kernetekster_8P88en.aux
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 20.
+LaTeX Font Info:    ... okay on input line 20.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 20.
+LaTeX Font Info:    ... okay on input line 20.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 20.
+LaTeX Font Info:    ... okay on input line 20.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 20.
+LaTeX Font Info:    ... okay on input line 20.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 20.
+LaTeX Font Info:    ... okay on input line 20.
+LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 20.
+LaTeX Font Info:    ... okay on input line 20.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 20.
+LaTeX Font Info:    ... okay on input line 20.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 20.
+LaTeX Font Info:    ... okay on input line 20.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 20.
+LaTeX Font Info:    ... okay on input line 20.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 20.
+LaTeX Font Info:    ... okay on input line 20.
+
+Package fontspec Info: 
+(fontspec)             Adjusting the maths setup (use [no-math] to avoid
+(fontspec)             this).
+
+\symlegacymaths=\mathgroup4
+LaTeX Font Info:    Overwriting symbol font `legacymaths' in version `bold'
+(Font)                  OT1/cmr/m/n --> OT1/cmr/bx/n on input line 20.
+LaTeX Font Info:    Redeclaring math accent \acute on input line 20.
+LaTeX Font Info:    Redeclaring math accent \grave on input line 20.
+LaTeX Font Info:    Redeclaring math accent \ddot on input line 20.
+LaTeX Font Info:    Redeclaring math accent \tilde on input line 20.
+LaTeX Font Info:    Redeclaring math accent \bar on input line 20.
+LaTeX Font Info:    Redeclaring math accent \breve on input line 20.
+LaTeX Font Info:    Redeclaring math accent \check on input line 20.
+LaTeX Font Info:    Redeclaring math accent \hat on input line 20.
+LaTeX Font Info:    Redeclaring math accent \dot on input line 20.
+LaTeX Font Info:    Redeclaring math accent \mathring on input line 20.
+LaTeX Font Info:    Redeclaring math symbol \colon on input line 20.
+LaTeX Font Info:    Redeclaring math symbol \Gamma on input line 20.
+LaTeX Font Info:    Redeclaring math symbol \Delta on input line 20.
+LaTeX Font Info:    Redeclaring math symbol \Theta on input line 20.
+LaTeX Font Info:    Redeclaring math symbol \Lambda on input line 20.
+LaTeX Font Info:    Redeclaring math symbol \Xi on input line 20.
+LaTeX Font Info:    Redeclaring math symbol \Pi on input line 20.
+LaTeX Font Info:    Redeclaring math symbol \Sigma on input line 20.
+LaTeX Font Info:    Redeclaring math symbol \Upsilon on input line 20.
+LaTeX Font Info:    Redeclaring math symbol \Phi on input line 20.
+LaTeX Font Info:    Redeclaring math symbol \Psi on input line 20.
+LaTeX Font Info:    Redeclaring math symbol \Omega on input line 20.
+LaTeX Font Info:    Redeclaring math symbol \mathdollar on input line 20.
+LaTeX Font Info:    Redeclaring symbol font `operators' on input line 20.
+LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
+(Font)              `operators' in the math version `normal' on input line 20.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
+(Font)                  OT1/cmr/m/n --> TU/lmr/m/n on input line 20.
+LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
+(Font)              `operators' in the math version `bold' on input line 20.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
+(Font)                  OT1/cmr/bx/n --> TU/lmr/m/n on input line 20.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
+(Font)                  TU/lmr/m/n --> TU/lmr/m/n on input line 20.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
+(Font)                  OT1/cmr/m/it --> TU/lmr/m/it on input line 20.
+LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
+(Font)                  OT1/cmr/bx/n --> TU/lmr/b/n on input line 20.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
+(Font)                  OT1/cmss/m/n --> TU/lmss/m/n on input line 20.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
+(Font)                  OT1/cmtt/m/n --> TU/lmtt/m/n on input line 20.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
+(Font)                  TU/lmr/m/n --> TU/lmr/b/n on input line 20.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
+(Font)                  OT1/cmr/bx/it --> TU/lmr/b/it on input line 20.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
+(Font)                  OT1/cmss/bx/n --> TU/lmss/b/n on input line 20.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
+(Font)                  OT1/cmtt/m/n --> TU/lmtt/b/n on input line 20.
+
+*geometry* driver: auto-detecting
+*geometry* detected driver: luatex
+*geometry* verbose mode - [ preamble ] result:
+* driver: luatex
+* paper: a4paper
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(71.13188pt, 455.24411pt, 71.13188pt)
+* v-part:(T,H,B)=(71.13188pt, 702.78308pt, 71.13188pt)
+* \paperwidth=597.50787pt
+* \paperheight=845.04684pt
+* \textwidth=455.24411pt
+* \textheight=702.78308pt
+* \oddsidemargin=-1.1381pt
+* \evensidemargin=-1.1381pt
+* \topmargin=-38.1381pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=11.0pt
+* \footskip=30.0pt
+* \marginparwidth=50.0pt
+* \marginparsep=10.0pt
+* \columnsep=10.0pt
+* \skip\footins=10.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+(/usr/local/texlive/2026basic/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+\scratchcounter=\count316
+\scratchdimen=\dimen173
+\scratchbox=\box55
+\nofMPsegments=\count317
+\nofMParguments=\count318
+\everyMPshowfont=\toks23
+\MPscratchCnt=\count319
+\MPscratchDim=\dimen174
+\MPnumerator=\count320
+\makeMPintoPDFobject=\count321
+\everyMPtoPDFconversion=\toks24
+) (/usr/local/texlive/2026basic/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 485.
+ (/usr/local/texlive/2026basic/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
+File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Live
+)) (/usr/local/texlive/2026basic/texmf-dist/tex/latex/pdflscape/pdflscape.sty
+Package: pdflscape 2025-06-23 v0.14 Display of landscape pages in PDF
+ (/usr/local/texlive/2026basic/texmf-dist/tex/latex/pdflscape/pdflscape-nometadata.sty
+Package: pdflscape-nometadata 2025-06-23 v0.14 Display of landscape pages in PDF (HO)
+ (/usr/local/texlive/2026basic/texmf-dist/tex/latex/graphics/lscape.sty
+Package: lscape 2020/05/28 v3.02 Landscape Pages (DPC)
+)
+Package pdflscape Info: Auto-detected driver: pdftex on input line 81.
+))
+Package hyperref Info: Link coloring OFF on input line 20.
+ (./kernetekster_8P88en.out) (./kernetekster_8P88en.out)
+\@outlinefile=\write3
+
+\openout3 = kernetekster_8P88en.out
+ [1
+
+{/usr/local/texlive/2026basic/texmf-var/fonts/map/pdftex/updmap/pdftex.map}] (./kernetekster_8P88en.toc
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <10.95> on input line 3.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <8> on input line 3.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <6> on input line 3.
+)
+\tf@toc=\write4
+
+\openout4 = kernetekster_8P88en.toc
+ [2]
+<../../../../../materials/We_Wear_the_Mask/We_Wear_the_Mask.pdf, id=100, 597.50829pt x 845.04709pt>
+File: ../../../../../materials/We_Wear_the_Mask/We_Wear_the_Mask.pdf Graphic file (type pdf)
+<use ../../../../../materials/We_Wear_the_Mask/We_Wear_the_Mask.pdf>
+Package luatex.def Info: ../../../../../materials/We_Wear_the_Mask/We_Wear_the_Mask.pdf  used on input line 45.
+(luatex.def)             Requested size: 597.50682pt x 845.04503pt.
+<../../../../../materials/We_Wear_the_Mask/We_Wear_the_Mask.pdf, id=102, page=1, 597.50829pt x 845.04709pt>
+File: ../../../../../materials/We_Wear_the_Mask/We_Wear_the_Mask.pdf Graphic file (type pdf)
+<use ../../../../../materials/We_Wear_the_Mask/We_Wear_the_Mask.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/We_Wear_the_Mask/We_Wear_the_Mask.pdf , page1 used on input line 45.
+(luatex.def)             Requested size: 597.50682pt x 845.04503pt.
+File: ../../../../../materials/We_Wear_the_Mask/We_Wear_the_Mask.pdf Graphic file (type pdf)
+<use ../../../../../materials/We_Wear_the_Mask/We_Wear_the_Mask.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/We_Wear_the_Mask/We_Wear_the_Mask.pdf , page1 used on input line 45.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/We_Wear_the_Mask/We_Wear_the_Mask.pdf Graphic file (type pdf)
+<use ../../../../../materials/We_Wear_the_Mask/We_Wear_the_Mask.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/We_Wear_the_Mask/We_Wear_the_Mask.pdf , page1 used on input line 45.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/We_Wear_the_Mask/We_Wear_the_Mask.pdf Graphic file (type pdf)
+<use ../../../../../materials/We_Wear_the_Mask/We_Wear_the_Mask.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/We_Wear_the_Mask/We_Wear_the_Mask.pdf , page1 used on input line 45.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/We_Wear_the_Mask/We_Wear_the_Mask.pdf Graphic file (type pdf)
+<use ../../../../../materials/We_Wear_the_Mask/We_Wear_the_Mask.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/We_Wear_the_Mask/We_Wear_the_Mask.pdf , page1 used on input line 45.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+ [3
+
+
+<../../../../../materials/We_Wear_the_Mask/We_Wear_the_Mask.pdf>]
+<../../../../../materials/The_two_kinds_of_stories_we_tell_ourselves/The_two_kinds_of_stories_we_tell_ourselves.pdf, id=131, 597.50829pt x 845.04709pt>
+File: ../../../../../materials/The_two_kinds_of_stories_we_tell_ourselves/The_two_kinds_of_stories_we_tell_ourselves.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_two_kinds_of_stories_we_tell_ourselves/The_two_kinds_of_stories_we_tell_ourselves.pdf>
+Package luatex.def Info: ../../../../../materials/The_two_kinds_of_stories_we_tell_ourselves/The_two_kinds_of_stories_we_tell_ourselves.pdf  used on input line 46.
+(luatex.def)             Requested size: 597.50682pt x 845.04503pt.
+<../../../../../materials/The_two_kinds_of_stories_we_tell_ourselves/The_two_kinds_of_stories_we_tell_ourselves.pdf, id=133, page=1, 597.50829pt x 845.04709pt>
+File: ../../../../../materials/The_two_kinds_of_stories_we_tell_ourselves/The_two_kinds_of_stories_we_tell_ourselves.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_two_kinds_of_stories_we_tell_ourselves/The_two_kinds_of_stories_we_tell_ourselves.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/The_two_kinds_of_stories_we_tell_ourselves/The_two_kinds_of_stories_we_tell_ourselves.pdf , page1 used on input line 46.
+(luatex.def)             Requested size: 597.50682pt x 845.04503pt.
+File: ../../../../../materials/The_two_kinds_of_stories_we_tell_ourselves/The_two_kinds_of_stories_we_tell_ourselves.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_two_kinds_of_stories_we_tell_ourselves/The_two_kinds_of_stories_we_tell_ourselves.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/The_two_kinds_of_stories_we_tell_ourselves/The_two_kinds_of_stories_we_tell_ourselves.pdf , page1 used on input line 46.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/The_two_kinds_of_stories_we_tell_ourselves/The_two_kinds_of_stories_we_tell_ourselves.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_two_kinds_of_stories_we_tell_ourselves/The_two_kinds_of_stories_we_tell_ourselves.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/The_two_kinds_of_stories_we_tell_ourselves/The_two_kinds_of_stories_we_tell_ourselves.pdf , page1 used on input line 46.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/The_two_kinds_of_stories_we_tell_ourselves/The_two_kinds_of_stories_we_tell_ourselves.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_two_kinds_of_stories_we_tell_ourselves/The_two_kinds_of_stories_we_tell_ourselves.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/The_two_kinds_of_stories_we_tell_ourselves/The_two_kinds_of_stories_we_tell_ourselves.pdf , page1 used on input line 46.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/The_two_kinds_of_stories_we_tell_ourselves/The_two_kinds_of_stories_we_tell_ourselves.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_two_kinds_of_stories_we_tell_ourselves/The_two_kinds_of_stories_we_tell_ourselves.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/The_two_kinds_of_stories_we_tell_ourselves/The_two_kinds_of_stories_we_tell_ourselves.pdf , page1 used on input line 46.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+ [4
+
+<../../../../../materials/The_two_kinds_of_stories_we_tell_ourselves/The_two_kinds_of_stories_we_tell_ourselves.pdf>]
+<../../../../../materials/The_Fly_Nobody_Programmed/The_Fly_Nobody_Programmed.pdf, id=162, 597.50829pt x 845.04709pt>
+File: ../../../../../materials/The_Fly_Nobody_Programmed/The_Fly_Nobody_Programmed.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Fly_Nobody_Programmed/The_Fly_Nobody_Programmed.pdf>
+Package luatex.def Info: ../../../../../materials/The_Fly_Nobody_Programmed/The_Fly_Nobody_Programmed.pdf  used on input line 47.
+(luatex.def)             Requested size: 597.50682pt x 845.04503pt.
+<../../../../../materials/The_Fly_Nobody_Programmed/The_Fly_Nobody_Programmed.pdf, id=164, page=1, 597.50829pt x 845.04709pt>
+File: ../../../../../materials/The_Fly_Nobody_Programmed/The_Fly_Nobody_Programmed.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Fly_Nobody_Programmed/The_Fly_Nobody_Programmed.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/The_Fly_Nobody_Programmed/The_Fly_Nobody_Programmed.pdf , page1 used on input line 47.
+(luatex.def)             Requested size: 597.50682pt x 845.04503pt.
+File: ../../../../../materials/The_Fly_Nobody_Programmed/The_Fly_Nobody_Programmed.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Fly_Nobody_Programmed/The_Fly_Nobody_Programmed.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/The_Fly_Nobody_Programmed/The_Fly_Nobody_Programmed.pdf , page1 used on input line 47.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/The_Fly_Nobody_Programmed/The_Fly_Nobody_Programmed.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Fly_Nobody_Programmed/The_Fly_Nobody_Programmed.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/The_Fly_Nobody_Programmed/The_Fly_Nobody_Programmed.pdf , page1 used on input line 47.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/The_Fly_Nobody_Programmed/The_Fly_Nobody_Programmed.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Fly_Nobody_Programmed/The_Fly_Nobody_Programmed.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/The_Fly_Nobody_Programmed/The_Fly_Nobody_Programmed.pdf , page1 used on input line 47.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/The_Fly_Nobody_Programmed/The_Fly_Nobody_Programmed.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Fly_Nobody_Programmed/The_Fly_Nobody_Programmed.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/The_Fly_Nobody_Programmed/The_Fly_Nobody_Programmed.pdf , page1 used on input line 47.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+ [5
+
+<../../../../../materials/The_Fly_Nobody_Programmed/The_Fly_Nobody_Programmed.pdf>]
+<../../../../../materials/The_Fly_Nobody_Programmed/The_Fly_Nobody_Programmed.pdf, id=201, page=2, 597.50829pt x 845.04709pt>
+File: ../../../../../materials/The_Fly_Nobody_Programmed/The_Fly_Nobody_Programmed.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Fly_Nobody_Programmed/The_Fly_Nobody_Programmed.pdf, page 2>
+Package luatex.def Info: ../../../../../materials/The_Fly_Nobody_Programmed/The_Fly_Nobody_Programmed.pdf , page2 used on input line 47.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/The_Fly_Nobody_Programmed/The_Fly_Nobody_Programmed.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Fly_Nobody_Programmed/The_Fly_Nobody_Programmed.pdf, page 2>
+Package luatex.def Info: ../../../../../materials/The_Fly_Nobody_Programmed/The_Fly_Nobody_Programmed.pdf , page2 used on input line 47.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/The_Fly_Nobody_Programmed/The_Fly_Nobody_Programmed.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Fly_Nobody_Programmed/The_Fly_Nobody_Programmed.pdf, page 2>
+Package luatex.def Info: ../../../../../materials/The_Fly_Nobody_Programmed/The_Fly_Nobody_Programmed.pdf , page2 used on input line 47.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+ [6
+
+<../../../../../materials/The_Fly_Nobody_Programmed/The_Fly_Nobody_Programmed.pdf>]
+<../../../../../materials/Have_You_Heard_of_Oscar_Wilde/Have_You_Heard_of_Oscar_Wilde.pdf, id=206, 597.5123pt x 845.04709pt>
+File: ../../../../../materials/Have_You_Heard_of_Oscar_Wilde/Have_You_Heard_of_Oscar_Wilde.pdf Graphic file (type pdf)
+<use ../../../../../materials/Have_You_Heard_of_Oscar_Wilde/Have_You_Heard_of_Oscar_Wilde.pdf>
+Package luatex.def Info: ../../../../../materials/Have_You_Heard_of_Oscar_Wilde/Have_You_Heard_of_Oscar_Wilde.pdf  used on input line 50.
+(luatex.def)             Requested size: 597.51083pt x 845.04503pt.
+<../../../../../materials/Have_You_Heard_of_Oscar_Wilde/Have_You_Heard_of_Oscar_Wilde.pdf, id=208, page=1, 597.5123pt x 845.04709pt>
+File: ../../../../../materials/Have_You_Heard_of_Oscar_Wilde/Have_You_Heard_of_Oscar_Wilde.pdf Graphic file (type pdf)
+<use ../../../../../materials/Have_You_Heard_of_Oscar_Wilde/Have_You_Heard_of_Oscar_Wilde.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/Have_You_Heard_of_Oscar_Wilde/Have_You_Heard_of_Oscar_Wilde.pdf , page1 used on input line 50.
+(luatex.def)             Requested size: 597.51083pt x 845.04503pt.
+File: ../../../../../materials/Have_You_Heard_of_Oscar_Wilde/Have_You_Heard_of_Oscar_Wilde.pdf Graphic file (type pdf)
+<use ../../../../../materials/Have_You_Heard_of_Oscar_Wilde/Have_You_Heard_of_Oscar_Wilde.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/Have_You_Heard_of_Oscar_Wilde/Have_You_Heard_of_Oscar_Wilde.pdf , page1 used on input line 50.
+(luatex.def)             Requested size: 597.53818pt x 845.08371pt.
+File: ../../../../../materials/Have_You_Heard_of_Oscar_Wilde/Have_You_Heard_of_Oscar_Wilde.pdf Graphic file (type pdf)
+<use ../../../../../materials/Have_You_Heard_of_Oscar_Wilde/Have_You_Heard_of_Oscar_Wilde.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/Have_You_Heard_of_Oscar_Wilde/Have_You_Heard_of_Oscar_Wilde.pdf , page1 used on input line 50.
+(luatex.def)             Requested size: 597.53818pt x 845.08371pt.
+File: ../../../../../materials/Have_You_Heard_of_Oscar_Wilde/Have_You_Heard_of_Oscar_Wilde.pdf Graphic file (type pdf)
+<use ../../../../../materials/Have_You_Heard_of_Oscar_Wilde/Have_You_Heard_of_Oscar_Wilde.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/Have_You_Heard_of_Oscar_Wilde/Have_You_Heard_of_Oscar_Wilde.pdf , page1 used on input line 50.
+(luatex.def)             Requested size: 597.53818pt x 845.08371pt.
+File: ../../../../../materials/Have_You_Heard_of_Oscar_Wilde/Have_You_Heard_of_Oscar_Wilde.pdf Graphic file (type pdf)
+<use ../../../../../materials/Have_You_Heard_of_Oscar_Wilde/Have_You_Heard_of_Oscar_Wilde.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/Have_You_Heard_of_Oscar_Wilde/Have_You_Heard_of_Oscar_Wilde.pdf , page1 used on input line 50.
+(luatex.def)             Requested size: 597.53818pt x 845.08371pt.
+ [7
+
+<../../../../../materials/Have_You_Heard_of_Oscar_Wilde/Have_You_Heard_of_Oscar_Wilde.pdf>]
+<../../../../../materials/Have_You_Heard_of_Oscar_Wilde/Have_You_Heard_of_Oscar_Wilde.pdf, id=235, page=2, 597.5123pt x 845.04709pt>
+File: ../../../../../materials/Have_You_Heard_of_Oscar_Wilde/Have_You_Heard_of_Oscar_Wilde.pdf Graphic file (type pdf)
+<use ../../../../../materials/Have_You_Heard_of_Oscar_Wilde/Have_You_Heard_of_Oscar_Wilde.pdf, page 2>
+Package luatex.def Info: ../../../../../materials/Have_You_Heard_of_Oscar_Wilde/Have_You_Heard_of_Oscar_Wilde.pdf , page2 used on input line 50.
+(luatex.def)             Requested size: 597.53818pt x 845.08371pt.
+File: ../../../../../materials/Have_You_Heard_of_Oscar_Wilde/Have_You_Heard_of_Oscar_Wilde.pdf Graphic file (type pdf)
+<use ../../../../../materials/Have_You_Heard_of_Oscar_Wilde/Have_You_Heard_of_Oscar_Wilde.pdf, page 2>
+Package luatex.def Info: ../../../../../materials/Have_You_Heard_of_Oscar_Wilde/Have_You_Heard_of_Oscar_Wilde.pdf , page2 used on input line 50.
+(luatex.def)             Requested size: 597.53818pt x 845.08371pt.
+File: ../../../../../materials/Have_You_Heard_of_Oscar_Wilde/Have_You_Heard_of_Oscar_Wilde.pdf Graphic file (type pdf)
+<use ../../../../../materials/Have_You_Heard_of_Oscar_Wilde/Have_You_Heard_of_Oscar_Wilde.pdf, page 2>
+Package luatex.def Info: ../../../../../materials/Have_You_Heard_of_Oscar_Wilde/Have_You_Heard_of_Oscar_Wilde.pdf , page2 used on input line 50.
+(luatex.def)             Requested size: 597.53818pt x 845.08371pt.
+ [8
+
+<../../../../../materials/Have_You_Heard_of_Oscar_Wilde/Have_You_Heard_of_Oscar_Wilde.pdf>]
+<../../../../../materials/Have_You_Heard_of_Oscar_Wilde/Have_You_Heard_of_Oscar_Wilde.pdf, id=240, page=3, 597.5123pt x 845.04709pt>
+File: ../../../../../materials/Have_You_Heard_of_Oscar_Wilde/Have_You_Heard_of_Oscar_Wilde.pdf Graphic file (type pdf)
+<use ../../../../../materials/Have_You_Heard_of_Oscar_Wilde/Have_You_Heard_of_Oscar_Wilde.pdf, page 3>
+Package luatex.def Info: ../../../../../materials/Have_You_Heard_of_Oscar_Wilde/Have_You_Heard_of_Oscar_Wilde.pdf , page3 used on input line 50.
+(luatex.def)             Requested size: 597.53818pt x 845.08371pt.
+File: ../../../../../materials/Have_You_Heard_of_Oscar_Wilde/Have_You_Heard_of_Oscar_Wilde.pdf Graphic file (type pdf)
+<use ../../../../../materials/Have_You_Heard_of_Oscar_Wilde/Have_You_Heard_of_Oscar_Wilde.pdf, page 3>
+Package luatex.def Info: ../../../../../materials/Have_You_Heard_of_Oscar_Wilde/Have_You_Heard_of_Oscar_Wilde.pdf , page3 used on input line 50.
+(luatex.def)             Requested size: 597.53818pt x 845.08371pt.
+File: ../../../../../materials/Have_You_Heard_of_Oscar_Wilde/Have_You_Heard_of_Oscar_Wilde.pdf Graphic file (type pdf)
+<use ../../../../../materials/Have_You_Heard_of_Oscar_Wilde/Have_You_Heard_of_Oscar_Wilde.pdf, page 3>
+Package luatex.def Info: ../../../../../materials/Have_You_Heard_of_Oscar_Wilde/Have_You_Heard_of_Oscar_Wilde.pdf , page3 used on input line 50.
+(luatex.def)             Requested size: 597.53818pt x 845.08371pt.
+ [9
+
+<../../../../../materials/Have_You_Heard_of_Oscar_Wilde/Have_You_Heard_of_Oscar_Wilde.pdf>]
+<../../../../../materials/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv.pdf, id=245, 597.50829pt x 845.04709pt>
+File: ../../../../../materials/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv.pdf Graphic file (type pdf)
+<use ../../../../../materials/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv.pdf>
+Package luatex.def Info: ../../../../../materials/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv.pdf  used on input line 51.
+(luatex.def)             Requested size: 597.50682pt x 845.04503pt.
+<../../../../../materials/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv.pdf, id=247, page=1, 597.50829pt x 845.04709pt>
+File: ../../../../../materials/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv.pdf Graphic file (type pdf)
+<use ../../../../../materials/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv.pdf , page1 used on input line 51.
+(luatex.def)             Requested size: 597.50682pt x 845.04503pt.
+File: ../../../../../materials/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv.pdf Graphic file (type pdf)
+<use ../../../../../materials/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv.pdf , page1 used on input line 51.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv.pdf Graphic file (type pdf)
+<use ../../../../../materials/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv.pdf , page1 used on input line 51.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv.pdf Graphic file (type pdf)
+<use ../../../../../materials/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv.pdf , page1 used on input line 51.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv.pdf Graphic file (type pdf)
+<use ../../../../../materials/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv.pdf , page1 used on input line 51.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+ [10
+
+<../../../../../materials/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv.pdf>]
+<../../../../../materials/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv.pdf, id=276, page=2, 597.50829pt x 845.04709pt>
+File: ../../../../../materials/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv.pdf Graphic file (type pdf)
+<use ../../../../../materials/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv.pdf, page 2>
+Package luatex.def Info: ../../../../../materials/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv.pdf , page2 used on input line 51.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv.pdf Graphic file (type pdf)
+<use ../../../../../materials/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv.pdf, page 2>
+Package luatex.def Info: ../../../../../materials/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv.pdf , page2 used on input line 51.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv.pdf Graphic file (type pdf)
+<use ../../../../../materials/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv.pdf, page 2>
+Package luatex.def Info: ../../../../../materials/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv.pdf , page2 used on input line 51.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+ [11
+
+<../../../../../materials/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv.pdf>]
+<../../../../../materials/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv.pdf, id=282, page=3, 597.50829pt x 845.04709pt>
+File: ../../../../../materials/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv.pdf Graphic file (type pdf)
+<use ../../../../../materials/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv.pdf, page 3>
+Package luatex.def Info: ../../../../../materials/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv.pdf , page3 used on input line 51.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv.pdf Graphic file (type pdf)
+<use ../../../../../materials/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv.pdf, page 3>
+Package luatex.def Info: ../../../../../materials/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv.pdf , page3 used on input line 51.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv.pdf Graphic file (type pdf)
+<use ../../../../../materials/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv.pdf, page 3>
+Package luatex.def Info: ../../../../../materials/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv.pdf , page3 used on input line 51.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+ [12
+
+<../../../../../materials/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv/How_thIrth_Wint_Rong_by_Hapless_Joeyhomeskoolguv.pdf>]
+<../../../../../materials/The_Dolls_House/The_Dolls_House.pdf, id=287, 597.5123pt x 845.04709pt>
+File: ../../../../../materials/The_Dolls_House/The_Dolls_House.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Dolls_House/The_Dolls_House.pdf>
+Package luatex.def Info: ../../../../../materials/The_Dolls_House/The_Dolls_House.pdf  used on input line 52.
+(luatex.def)             Requested size: 597.51083pt x 845.04503pt.
+<../../../../../materials/The_Dolls_House/The_Dolls_House.pdf, id=289, page=1, 597.5123pt x 845.04709pt>
+File: ../../../../../materials/The_Dolls_House/The_Dolls_House.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Dolls_House/The_Dolls_House.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/The_Dolls_House/The_Dolls_House.pdf , page1 used on input line 52.
+(luatex.def)             Requested size: 597.51083pt x 845.04503pt.
+File: ../../../../../materials/The_Dolls_House/The_Dolls_House.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Dolls_House/The_Dolls_House.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/The_Dolls_House/The_Dolls_House.pdf , page1 used on input line 52.
+(luatex.def)             Requested size: 597.53818pt x 845.08371pt.
+File: ../../../../../materials/The_Dolls_House/The_Dolls_House.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Dolls_House/The_Dolls_House.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/The_Dolls_House/The_Dolls_House.pdf , page1 used on input line 52.
+(luatex.def)             Requested size: 597.53818pt x 845.08371pt.
+File: ../../../../../materials/The_Dolls_House/The_Dolls_House.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Dolls_House/The_Dolls_House.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/The_Dolls_House/The_Dolls_House.pdf , page1 used on input line 52.
+(luatex.def)             Requested size: 597.53818pt x 845.08371pt.
+File: ../../../../../materials/The_Dolls_House/The_Dolls_House.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Dolls_House/The_Dolls_House.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/The_Dolls_House/The_Dolls_House.pdf , page1 used on input line 52.
+(luatex.def)             Requested size: 597.53818pt x 845.08371pt.
+ [13
+
+<../../../../../materials/The_Dolls_House/The_Dolls_House.pdf>]
+<../../../../../materials/The_Dolls_House/The_Dolls_House.pdf, id=316, page=2, 597.5123pt x 845.04709pt>
+File: ../../../../../materials/The_Dolls_House/The_Dolls_House.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Dolls_House/The_Dolls_House.pdf, page 2>
+Package luatex.def Info: ../../../../../materials/The_Dolls_House/The_Dolls_House.pdf , page2 used on input line 52.
+(luatex.def)             Requested size: 597.53818pt x 845.08371pt.
+File: ../../../../../materials/The_Dolls_House/The_Dolls_House.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Dolls_House/The_Dolls_House.pdf, page 2>
+Package luatex.def Info: ../../../../../materials/The_Dolls_House/The_Dolls_House.pdf , page2 used on input line 52.
+(luatex.def)             Requested size: 597.53818pt x 845.08371pt.
+File: ../../../../../materials/The_Dolls_House/The_Dolls_House.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Dolls_House/The_Dolls_House.pdf, page 2>
+Package luatex.def Info: ../../../../../materials/The_Dolls_House/The_Dolls_House.pdf , page2 used on input line 52.
+(luatex.def)             Requested size: 597.53818pt x 845.08371pt.
+ [14
+
+<../../../../../materials/The_Dolls_House/The_Dolls_House.pdf>]
+<../../../../../materials/The_Dolls_House/The_Dolls_House.pdf, id=321, page=3, 597.5123pt x 845.04709pt>
+File: ../../../../../materials/The_Dolls_House/The_Dolls_House.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Dolls_House/The_Dolls_House.pdf, page 3>
+Package luatex.def Info: ../../../../../materials/The_Dolls_House/The_Dolls_House.pdf , page3 used on input line 52.
+(luatex.def)             Requested size: 597.53818pt x 845.08371pt.
+File: ../../../../../materials/The_Dolls_House/The_Dolls_House.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Dolls_House/The_Dolls_House.pdf, page 3>
+Package luatex.def Info: ../../../../../materials/The_Dolls_House/The_Dolls_House.pdf , page3 used on input line 52.
+(luatex.def)             Requested size: 597.53818pt x 845.08371pt.
+File: ../../../../../materials/The_Dolls_House/The_Dolls_House.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Dolls_House/The_Dolls_House.pdf, page 3>
+Package luatex.def Info: ../../../../../materials/The_Dolls_House/The_Dolls_House.pdf , page3 used on input line 52.
+(luatex.def)             Requested size: 597.53818pt x 845.08371pt.
+ [15
+
+<../../../../../materials/The_Dolls_House/The_Dolls_House.pdf>]
+<../../../../../materials/The_Dolls_House/The_Dolls_House.pdf, id=326, page=4, 597.5123pt x 845.04709pt>
+File: ../../../../../materials/The_Dolls_House/The_Dolls_House.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Dolls_House/The_Dolls_House.pdf, page 4>
+Package luatex.def Info: ../../../../../materials/The_Dolls_House/The_Dolls_House.pdf , page4 used on input line 52.
+(luatex.def)             Requested size: 597.53818pt x 845.08371pt.
+File: ../../../../../materials/The_Dolls_House/The_Dolls_House.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Dolls_House/The_Dolls_House.pdf, page 4>
+Package luatex.def Info: ../../../../../materials/The_Dolls_House/The_Dolls_House.pdf , page4 used on input line 52.
+(luatex.def)             Requested size: 597.53818pt x 845.08371pt.
+File: ../../../../../materials/The_Dolls_House/The_Dolls_House.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Dolls_House/The_Dolls_House.pdf, page 4>
+Package luatex.def Info: ../../../../../materials/The_Dolls_House/The_Dolls_House.pdf , page4 used on input line 52.
+(luatex.def)             Requested size: 597.53818pt x 845.08371pt.
+ [16
+
+<../../../../../materials/The_Dolls_House/The_Dolls_House.pdf>]
+<../../../../../materials/The_Dolls_House/The_Dolls_House.pdf, id=331, page=5, 597.5123pt x 845.04709pt>
+File: ../../../../../materials/The_Dolls_House/The_Dolls_House.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Dolls_House/The_Dolls_House.pdf, page 5>
+Package luatex.def Info: ../../../../../materials/The_Dolls_House/The_Dolls_House.pdf , page5 used on input line 52.
+(luatex.def)             Requested size: 597.53818pt x 845.08371pt.
+File: ../../../../../materials/The_Dolls_House/The_Dolls_House.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Dolls_House/The_Dolls_House.pdf, page 5>
+Package luatex.def Info: ../../../../../materials/The_Dolls_House/The_Dolls_House.pdf , page5 used on input line 52.
+(luatex.def)             Requested size: 597.53818pt x 845.08371pt.
+File: ../../../../../materials/The_Dolls_House/The_Dolls_House.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Dolls_House/The_Dolls_House.pdf, page 5>
+Package luatex.def Info: ../../../../../materials/The_Dolls_House/The_Dolls_House.pdf , page5 used on input line 52.
+(luatex.def)             Requested size: 597.53818pt x 845.08371pt.
+ [17
+
+<../../../../../materials/The_Dolls_House/The_Dolls_House.pdf>]
+<../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf, id=337, 597.5123pt x 845.04709pt>
+File: ../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf Graphic file (type pdf)
+<use ../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf>
+Package luatex.def Info: ../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf  used on input line 53.
+(luatex.def)             Requested size: 597.51083pt x 845.04503pt.
+<../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf, id=339, page=1, 597.5123pt x 845.04709pt>
+File: ../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf Graphic file (type pdf)
+<use ../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf , page1 used on input line 53.
+(luatex.def)             Requested size: 597.51083pt x 845.04503pt.
+File: ../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf Graphic file (type pdf)
+<use ../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf , page1 used on input line 53.
+(luatex.def)             Requested size: 597.53818pt x 845.08371pt.
+File: ../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf Graphic file (type pdf)
+<use ../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf , page1 used on input line 53.
+(luatex.def)             Requested size: 597.53818pt x 845.08371pt.
+File: ../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf Graphic file (type pdf)
+<use ../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf , page1 used on input line 53.
+(luatex.def)             Requested size: 597.53818pt x 845.08371pt.
+File: ../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf Graphic file (type pdf)
+<use ../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf , page1 used on input line 53.
+(luatex.def)             Requested size: 597.53818pt x 845.08371pt.
+ [18
+
+<../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf>]
+<../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf, id=366, page=2, 597.5123pt x 845.04709pt>
+File: ../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf Graphic file (type pdf)
+<use ../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf, page 2>
+Package luatex.def Info: ../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf , page2 used on input line 53.
+(luatex.def)             Requested size: 597.53818pt x 845.08371pt.
+File: ../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf Graphic file (type pdf)
+<use ../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf, page 2>
+Package luatex.def Info: ../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf , page2 used on input line 53.
+(luatex.def)             Requested size: 597.53818pt x 845.08371pt.
+File: ../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf Graphic file (type pdf)
+<use ../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf, page 2>
+Package luatex.def Info: ../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf , page2 used on input line 53.
+(luatex.def)             Requested size: 597.53818pt x 845.08371pt.
+ [19
+
+<../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf>]
+<../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf, id=371, page=3, 597.5123pt x 845.04709pt>
+File: ../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf Graphic file (type pdf)
+<use ../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf, page 3>
+Package luatex.def Info: ../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf , page3 used on input line 53.
+(luatex.def)             Requested size: 597.53818pt x 845.08371pt.
+File: ../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf Graphic file (type pdf)
+<use ../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf, page 3>
+Package luatex.def Info: ../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf , page3 used on input line 53.
+(luatex.def)             Requested size: 597.53818pt x 845.08371pt.
+File: ../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf Graphic file (type pdf)
+<use ../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf, page 3>
+Package luatex.def Info: ../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf , page3 used on input line 53.
+(luatex.def)             Requested size: 597.53818pt x 845.08371pt.
+ [20
+
+<../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf>]
+<../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf, id=376, page=4, 597.5123pt x 845.04709pt>
+File: ../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf Graphic file (type pdf)
+<use ../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf, page 4>
+Package luatex.def Info: ../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf , page4 used on input line 53.
+(luatex.def)             Requested size: 597.53818pt x 845.08371pt.
+File: ../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf Graphic file (type pdf)
+<use ../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf, page 4>
+Package luatex.def Info: ../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf , page4 used on input line 53.
+(luatex.def)             Requested size: 597.53818pt x 845.08371pt.
+File: ../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf Graphic file (type pdf)
+<use ../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf, page 4>
+Package luatex.def Info: ../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf , page4 used on input line 53.
+(luatex.def)             Requested size: 597.53818pt x 845.08371pt.
+ [21
+
+<../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf>]
+<../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf, id=382, page=5, 597.5123pt x 845.04709pt>
+File: ../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf Graphic file (type pdf)
+<use ../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf, page 5>
+Package luatex.def Info: ../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf , page5 used on input line 53.
+(luatex.def)             Requested size: 597.53818pt x 845.08371pt.
+File: ../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf Graphic file (type pdf)
+<use ../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf, page 5>
+Package luatex.def Info: ../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf , page5 used on input line 53.
+(luatex.def)             Requested size: 597.53818pt x 845.08371pt.
+File: ../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf Graphic file (type pdf)
+<use ../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf, page 5>
+Package luatex.def Info: ../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf , page5 used on input line 53.
+(luatex.def)             Requested size: 597.53818pt x 845.08371pt.
+ [22
+
+<../../../../../materials/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly/New_Zealand_Prime_Minister_Addresses_United_Nations_General_Assembly.pdf>]
+<../../../../../materials/Brave_New_World/Brave_New_World.pdf, id=387, 597.50829pt x 845.04709pt>
+File: ../../../../../materials/Brave_New_World/Brave_New_World.pdf Graphic file (type pdf)
+<use ../../../../../materials/Brave_New_World/Brave_New_World.pdf>
+Package luatex.def Info: ../../../../../materials/Brave_New_World/Brave_New_World.pdf  used on input line 56.
+(luatex.def)             Requested size: 597.50682pt x 845.04503pt.
+<../../../../../materials/Brave_New_World/Brave_New_World.pdf, id=389, page=1, 597.50829pt x 845.04709pt>
+File: ../../../../../materials/Brave_New_World/Brave_New_World.pdf Graphic file (type pdf)
+<use ../../../../../materials/Brave_New_World/Brave_New_World.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/Brave_New_World/Brave_New_World.pdf , page1 used on input line 56.
+(luatex.def)             Requested size: 597.50682pt x 845.04503pt.
+File: ../../../../../materials/Brave_New_World/Brave_New_World.pdf Graphic file (type pdf)
+<use ../../../../../materials/Brave_New_World/Brave_New_World.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/Brave_New_World/Brave_New_World.pdf , page1 used on input line 56.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/Brave_New_World/Brave_New_World.pdf Graphic file (type pdf)
+<use ../../../../../materials/Brave_New_World/Brave_New_World.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/Brave_New_World/Brave_New_World.pdf , page1 used on input line 56.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/Brave_New_World/Brave_New_World.pdf Graphic file (type pdf)
+<use ../../../../../materials/Brave_New_World/Brave_New_World.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/Brave_New_World/Brave_New_World.pdf , page1 used on input line 56.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/Brave_New_World/Brave_New_World.pdf Graphic file (type pdf)
+<use ../../../../../materials/Brave_New_World/Brave_New_World.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/Brave_New_World/Brave_New_World.pdf , page1 used on input line 56.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+ [23
+
+<../../../../../materials/Brave_New_World/Brave_New_World.pdf>]
+<../../../../../materials/Brave_New_World/Brave_New_World.pdf, id=418, page=2, 597.50829pt x 845.04709pt>
+File: ../../../../../materials/Brave_New_World/Brave_New_World.pdf Graphic file (type pdf)
+<use ../../../../../materials/Brave_New_World/Brave_New_World.pdf, page 2>
+Package luatex.def Info: ../../../../../materials/Brave_New_World/Brave_New_World.pdf , page2 used on input line 56.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/Brave_New_World/Brave_New_World.pdf Graphic file (type pdf)
+<use ../../../../../materials/Brave_New_World/Brave_New_World.pdf, page 2>
+Package luatex.def Info: ../../../../../materials/Brave_New_World/Brave_New_World.pdf , page2 used on input line 56.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/Brave_New_World/Brave_New_World.pdf Graphic file (type pdf)
+<use ../../../../../materials/Brave_New_World/Brave_New_World.pdf, page 2>
+Package luatex.def Info: ../../../../../materials/Brave_New_World/Brave_New_World.pdf , page2 used on input line 56.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+ [24
+
+<../../../../../materials/Brave_New_World/Brave_New_World.pdf>]
+<../../../../../materials/Brave_New_World/Brave_New_World.pdf, id=423, page=3, 597.50829pt x 845.04709pt>
+File: ../../../../../materials/Brave_New_World/Brave_New_World.pdf Graphic file (type pdf)
+<use ../../../../../materials/Brave_New_World/Brave_New_World.pdf, page 3>
+Package luatex.def Info: ../../../../../materials/Brave_New_World/Brave_New_World.pdf , page3 used on input line 56.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/Brave_New_World/Brave_New_World.pdf Graphic file (type pdf)
+<use ../../../../../materials/Brave_New_World/Brave_New_World.pdf, page 3>
+Package luatex.def Info: ../../../../../materials/Brave_New_World/Brave_New_World.pdf , page3 used on input line 56.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/Brave_New_World/Brave_New_World.pdf Graphic file (type pdf)
+<use ../../../../../materials/Brave_New_World/Brave_New_World.pdf, page 3>
+Package luatex.def Info: ../../../../../materials/Brave_New_World/Brave_New_World.pdf , page3 used on input line 56.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+ [25
+
+<../../../../../materials/Brave_New_World/Brave_New_World.pdf>]
+<../../../../../materials/Brave_New_World/Brave_New_World.pdf, id=435, page=4, 597.50829pt x 845.04709pt>
+File: ../../../../../materials/Brave_New_World/Brave_New_World.pdf Graphic file (type pdf)
+<use ../../../../../materials/Brave_New_World/Brave_New_World.pdf, page 4>
+Package luatex.def Info: ../../../../../materials/Brave_New_World/Brave_New_World.pdf , page4 used on input line 56.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/Brave_New_World/Brave_New_World.pdf Graphic file (type pdf)
+<use ../../../../../materials/Brave_New_World/Brave_New_World.pdf, page 4>
+Package luatex.def Info: ../../../../../materials/Brave_New_World/Brave_New_World.pdf , page4 used on input line 56.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/Brave_New_World/Brave_New_World.pdf Graphic file (type pdf)
+<use ../../../../../materials/Brave_New_World/Brave_New_World.pdf, page 4>
+Package luatex.def Info: ../../../../../materials/Brave_New_World/Brave_New_World.pdf , page4 used on input line 56.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+ [26
+
+<../../../../../materials/Brave_New_World/Brave_New_World.pdf>]
+<../../../../../materials/Brave_New_World/Brave_New_World.pdf, id=440, page=5, 597.50829pt x 845.04709pt>
+File: ../../../../../materials/Brave_New_World/Brave_New_World.pdf Graphic file (type pdf)
+<use ../../../../../materials/Brave_New_World/Brave_New_World.pdf, page 5>
+Package luatex.def Info: ../../../../../materials/Brave_New_World/Brave_New_World.pdf , page5 used on input line 56.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/Brave_New_World/Brave_New_World.pdf Graphic file (type pdf)
+<use ../../../../../materials/Brave_New_World/Brave_New_World.pdf, page 5>
+Package luatex.def Info: ../../../../../materials/Brave_New_World/Brave_New_World.pdf , page5 used on input line 56.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/Brave_New_World/Brave_New_World.pdf Graphic file (type pdf)
+<use ../../../../../materials/Brave_New_World/Brave_New_World.pdf, page 5>
+Package luatex.def Info: ../../../../../materials/Brave_New_World/Brave_New_World.pdf , page5 used on input line 56.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+ [27
+
+<../../../../../materials/Brave_New_World/Brave_New_World.pdf>]
+<../../../../../materials/Brave_New_World/Brave_New_World.pdf, id=445, page=6, 597.50829pt x 845.04709pt>
+File: ../../../../../materials/Brave_New_World/Brave_New_World.pdf Graphic file (type pdf)
+<use ../../../../../materials/Brave_New_World/Brave_New_World.pdf, page 6>
+Package luatex.def Info: ../../../../../materials/Brave_New_World/Brave_New_World.pdf , page6 used on input line 56.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/Brave_New_World/Brave_New_World.pdf Graphic file (type pdf)
+<use ../../../../../materials/Brave_New_World/Brave_New_World.pdf, page 6>
+Package luatex.def Info: ../../../../../materials/Brave_New_World/Brave_New_World.pdf , page6 used on input line 56.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/Brave_New_World/Brave_New_World.pdf Graphic file (type pdf)
+<use ../../../../../materials/Brave_New_World/Brave_New_World.pdf, page 6>
+Package luatex.def Info: ../../../../../materials/Brave_New_World/Brave_New_World.pdf , page6 used on input line 56.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+ [28
+
+<../../../../../materials/Brave_New_World/Brave_New_World.pdf>]
+<../../../../../materials/Brave_New_World/Brave_New_World.pdf, id=450, page=7, 597.50829pt x 845.04709pt>
+File: ../../../../../materials/Brave_New_World/Brave_New_World.pdf Graphic file (type pdf)
+<use ../../../../../materials/Brave_New_World/Brave_New_World.pdf, page 7>
+Package luatex.def Info: ../../../../../materials/Brave_New_World/Brave_New_World.pdf , page7 used on input line 56.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/Brave_New_World/Brave_New_World.pdf Graphic file (type pdf)
+<use ../../../../../materials/Brave_New_World/Brave_New_World.pdf, page 7>
+Package luatex.def Info: ../../../../../materials/Brave_New_World/Brave_New_World.pdf , page7 used on input line 56.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/Brave_New_World/Brave_New_World.pdf Graphic file (type pdf)
+<use ../../../../../materials/Brave_New_World/Brave_New_World.pdf, page 7>
+Package luatex.def Info: ../../../../../materials/Brave_New_World/Brave_New_World.pdf , page7 used on input line 56.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+ [29
+
+<../../../../../materials/Brave_New_World/Brave_New_World.pdf>]
+<../../../../../materials/Brave_New_World/Brave_New_World.pdf, id=455, page=8, 597.50829pt x 845.04709pt>
+File: ../../../../../materials/Brave_New_World/Brave_New_World.pdf Graphic file (type pdf)
+<use ../../../../../materials/Brave_New_World/Brave_New_World.pdf, page 8>
+Package luatex.def Info: ../../../../../materials/Brave_New_World/Brave_New_World.pdf , page8 used on input line 56.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/Brave_New_World/Brave_New_World.pdf Graphic file (type pdf)
+<use ../../../../../materials/Brave_New_World/Brave_New_World.pdf, page 8>
+Package luatex.def Info: ../../../../../materials/Brave_New_World/Brave_New_World.pdf , page8 used on input line 56.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/Brave_New_World/Brave_New_World.pdf Graphic file (type pdf)
+<use ../../../../../materials/Brave_New_World/Brave_New_World.pdf, page 8>
+Package luatex.def Info: ../../../../../materials/Brave_New_World/Brave_New_World.pdf , page8 used on input line 56.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+ [30
+
+<../../../../../materials/Brave_New_World/Brave_New_World.pdf>]
+<../../../../../materials/The_Relive_Box/The_Relive_box.pdf, id=460, 597.50829pt x 845.04709pt>
+File: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Relive_Box/The_Relive_box.pdf>
+Package luatex.def Info: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf  used on input line 57.
+(luatex.def)             Requested size: 597.50682pt x 845.04503pt.
+<../../../../../materials/The_Relive_Box/The_Relive_box.pdf, id=462, page=1, 597.50829pt x 845.04709pt>
+File: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Relive_Box/The_Relive_box.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf , page1 used on input line 57.
+(luatex.def)             Requested size: 597.50682pt x 845.04503pt.
+File: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Relive_Box/The_Relive_box.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf , page1 used on input line 57.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Relive_Box/The_Relive_box.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf , page1 used on input line 57.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Relive_Box/The_Relive_box.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf , page1 used on input line 57.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Relive_Box/The_Relive_box.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf , page1 used on input line 57.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+ [31
+
+<../../../../../materials/The_Relive_Box/The_Relive_box.pdf>]
+<../../../../../materials/The_Relive_Box/The_Relive_box.pdf, id=485, page=2, 597.50829pt x 845.04709pt>
+File: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Relive_Box/The_Relive_box.pdf, page 2>
+Package luatex.def Info: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf , page2 used on input line 57.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Relive_Box/The_Relive_box.pdf, page 2>
+Package luatex.def Info: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf , page2 used on input line 57.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Relive_Box/The_Relive_box.pdf, page 2>
+Package luatex.def Info: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf , page2 used on input line 57.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+ [32
+
+<../../../../../materials/The_Relive_Box/The_Relive_box.pdf>]
+<../../../../../materials/The_Relive_Box/The_Relive_box.pdf, id=490, page=3, 597.50829pt x 845.04709pt>
+File: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Relive_Box/The_Relive_box.pdf, page 3>
+Package luatex.def Info: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf , page3 used on input line 57.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Relive_Box/The_Relive_box.pdf, page 3>
+Package luatex.def Info: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf , page3 used on input line 57.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Relive_Box/The_Relive_box.pdf, page 3>
+Package luatex.def Info: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf , page3 used on input line 57.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+ [33
+
+<../../../../../materials/The_Relive_Box/The_Relive_box.pdf>]
+<../../../../../materials/The_Relive_Box/The_Relive_box.pdf, id=495, page=4, 597.50829pt x 845.04709pt>
+File: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Relive_Box/The_Relive_box.pdf, page 4>
+Package luatex.def Info: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf , page4 used on input line 57.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Relive_Box/The_Relive_box.pdf, page 4>
+Package luatex.def Info: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf , page4 used on input line 57.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Relive_Box/The_Relive_box.pdf, page 4>
+Package luatex.def Info: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf , page4 used on input line 57.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+ [34
+
+<../../../../../materials/The_Relive_Box/The_Relive_box.pdf>]
+<../../../../../materials/The_Relive_Box/The_Relive_box.pdf, id=500, page=5, 597.50829pt x 845.04709pt>
+File: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Relive_Box/The_Relive_box.pdf, page 5>
+Package luatex.def Info: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf , page5 used on input line 57.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Relive_Box/The_Relive_box.pdf, page 5>
+Package luatex.def Info: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf , page5 used on input line 57.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Relive_Box/The_Relive_box.pdf, page 5>
+Package luatex.def Info: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf , page5 used on input line 57.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+ [35
+
+<../../../../../materials/The_Relive_Box/The_Relive_box.pdf>]
+<../../../../../materials/The_Relive_Box/The_Relive_box.pdf, id=506, page=6, 597.50829pt x 845.04709pt>
+File: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Relive_Box/The_Relive_box.pdf, page 6>
+Package luatex.def Info: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf , page6 used on input line 57.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Relive_Box/The_Relive_box.pdf, page 6>
+Package luatex.def Info: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf , page6 used on input line 57.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Relive_Box/The_Relive_box.pdf, page 6>
+Package luatex.def Info: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf , page6 used on input line 57.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+ [36
+
+<../../../../../materials/The_Relive_Box/The_Relive_box.pdf>]
+<../../../../../materials/The_Relive_Box/The_Relive_box.pdf, id=511, page=7, 597.50829pt x 845.04709pt>
+File: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Relive_Box/The_Relive_box.pdf, page 7>
+Package luatex.def Info: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf , page7 used on input line 57.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Relive_Box/The_Relive_box.pdf, page 7>
+Package luatex.def Info: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf , page7 used on input line 57.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Relive_Box/The_Relive_box.pdf, page 7>
+Package luatex.def Info: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf , page7 used on input line 57.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+ [37
+
+<../../../../../materials/The_Relive_Box/The_Relive_box.pdf>]
+<../../../../../materials/The_Relive_Box/The_Relive_box.pdf, id=516, page=8, 597.50829pt x 845.04709pt>
+File: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Relive_Box/The_Relive_box.pdf, page 8>
+Package luatex.def Info: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf , page8 used on input line 57.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Relive_Box/The_Relive_box.pdf, page 8>
+Package luatex.def Info: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf , page8 used on input line 57.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Relive_Box/The_Relive_box.pdf, page 8>
+Package luatex.def Info: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf , page8 used on input line 57.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+ [38
+
+<../../../../../materials/The_Relive_Box/The_Relive_box.pdf>]
+<../../../../../materials/The_Relive_Box/The_Relive_box.pdf, id=521, page=9, 597.50829pt x 845.04709pt>
+File: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Relive_Box/The_Relive_box.pdf, page 9>
+Package luatex.def Info: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf , page9 used on input line 57.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Relive_Box/The_Relive_box.pdf, page 9>
+Package luatex.def Info: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf , page9 used on input line 57.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Relive_Box/The_Relive_box.pdf, page 9>
+Package luatex.def Info: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf , page9 used on input line 57.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+ [39
+
+<../../../../../materials/The_Relive_Box/The_Relive_box.pdf>]
+<../../../../../materials/The_Relive_Box/The_Relive_box.pdf, id=526, page=10, 597.50829pt x 845.04709pt>
+File: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Relive_Box/The_Relive_box.pdf, page 10>
+Package luatex.def Info: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf , page10 used on input line 57.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Relive_Box/The_Relive_box.pdf, page 10>
+Package luatex.def Info: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf , page10 used on input line 57.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Relive_Box/The_Relive_box.pdf, page 10>
+Package luatex.def Info: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf , page10 used on input line 57.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+ [40
+
+<../../../../../materials/The_Relive_Box/The_Relive_box.pdf>]
+<../../../../../materials/The_Relive_Box/The_Relive_box.pdf, id=531, page=11, 597.50829pt x 845.04709pt>
+File: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Relive_Box/The_Relive_box.pdf, page 11>
+Package luatex.def Info: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf , page11 used on input line 57.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Relive_Box/The_Relive_box.pdf, page 11>
+Package luatex.def Info: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf , page11 used on input line 57.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Relive_Box/The_Relive_box.pdf, page 11>
+Package luatex.def Info: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf , page11 used on input line 57.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+
+[41
+
+<../../../../../materials/The_Relive_Box/The_Relive_box.pdf>]
+<../../../../../materials/The_Relive_Box/The_Relive_box.pdf, id=537, page=12, 597.50829pt x 845.04709pt>
+File: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Relive_Box/The_Relive_box.pdf, page 12>
+Package luatex.def Info: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf , page12 used on input line 57.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Relive_Box/The_Relive_box.pdf, page 12>
+Package luatex.def Info: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf , page12 used on input line 57.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Relive_Box/The_Relive_box.pdf, page 12>
+Package luatex.def Info: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf , page12 used on input line 57.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+ [42
+
+<../../../../../materials/The_Relive_Box/The_Relive_box.pdf>]
+<../../../../../materials/The_Relive_Box/The_Relive_box.pdf, id=542, page=13, 597.50829pt x 845.04709pt>
+File: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Relive_Box/The_Relive_box.pdf, page 13>
+Package luatex.def Info: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf , page13 used on input line 57.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Relive_Box/The_Relive_box.pdf, page 13>
+Package luatex.def Info: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf , page13 used on input line 57.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf Graphic file (type pdf)
+<use ../../../../../materials/The_Relive_Box/The_Relive_box.pdf, page 13>
+Package luatex.def Info: ../../../../../materials/The_Relive_Box/The_Relive_box.pdf , page13 used on input line 57.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+ [43
+
+<../../../../../materials/The_Relive_Box/The_Relive_box.pdf>]
+<../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, id=547, 421.10123pt x 597.50829pt>
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf  used on input line 58.
+(luatex.def)             Requested size: 421.10019pt x 597.50682pt.
+<../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, id=549, page=1, 421.10123pt x 597.50829pt>
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page1 used on input line 58.
+(luatex.def)             Requested size: 421.10019pt x 597.50682pt.
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page1 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page1 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page1 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page1 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+ [44
+
+<../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf>]
+<../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, id=564, page=2, 421.10123pt x 597.50829pt>
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 2>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page2 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 2>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page2 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 2>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page2 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+ [45
+
+<../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf>]
+<../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, id=569, page=3, 421.10123pt x 597.50829pt>
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 3>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page3 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 3>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page3 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 3>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page3 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+ [46
+
+<../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf>]
+<../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, id=574, page=4, 421.10123pt x 597.50829pt>
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 4>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page4 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 4>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page4 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 4>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page4 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+ [47
+
+<../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf>]
+<../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, id=579, page=5, 421.10123pt x 597.50829pt>
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 5>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page5 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 5>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page5 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 5>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page5 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+ [48
+
+<../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf>]
+<../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, id=584, page=6, 421.10123pt x 597.50829pt>
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 6>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page6 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 6>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page6 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 6>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page6 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+ [49
+
+<../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf>]
+<../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, id=589, page=7, 421.10123pt x 597.50829pt>
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 7>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page7 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 7>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page7 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 7>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page7 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+ [50
+
+<../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf>]
+<../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, id=594, page=8, 421.10123pt x 597.50829pt>
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 8>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page8 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 8>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page8 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 8>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page8 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+ [51
+
+<../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf>]
+<../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, id=600, page=9, 421.10123pt x 597.50829pt>
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 9>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page9 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 9>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page9 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 9>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page9 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+ [52
+
+<../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf>]
+<../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, id=605, page=10, 421.10123pt x 597.50829pt>
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 10>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page10 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 10>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page10 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 10>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page10 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+ [53
+
+<../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf>]
+<../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, id=610, page=11, 421.10123pt x 597.50829pt>
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 11>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page11 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 11>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page11 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 11>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page11 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+ [54
+
+<../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf>]
+<../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, id=615, page=12, 421.10123pt x 597.50829pt>
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 12>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page12 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 12>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page12 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 12>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page12 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+ [55
+
+<../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf>]
+<../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, id=620, page=13, 421.10123pt x 597.50829pt>
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 13>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page13 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 13>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page13 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 13>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page13 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+ [56
+
+<../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf>]
+<../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, id=625, page=14, 421.10123pt x 597.50829pt>
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 14>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page14 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 14>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page14 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 14>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page14 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+ [57
+
+<../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf>]
+<../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, id=630, page=15, 421.10123pt x 597.50829pt>
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 15>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page15 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 15>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page15 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 15>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page15 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+ [58
+
+<../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf>]
+<../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, id=635, page=16, 421.10123pt x 597.50829pt>
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 16>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page16 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 16>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page16 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 16>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page16 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+ [59
+
+<../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf>]
+<../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, id=640, page=17, 421.10123pt x 597.50829pt>
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 17>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page17 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 17>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page17 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 17>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page17 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+ [60
+
+<../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf>]
+<../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, id=645, page=18, 421.10123pt x 597.50829pt>
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 18>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page18 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 18>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page18 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 18>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page18 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+ [61
+
+<../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf>]
+<../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, id=651, page=19, 421.10123pt x 597.50829pt>
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 19>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page19 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 19>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page19 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 19>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page19 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+ [62
+
+<../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf>]
+<../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, id=656, page=20, 421.10123pt x 597.50829pt>
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 20>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page20 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 20>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page20 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 20>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page20 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+ [63
+
+<../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf>]
+<../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, id=661, page=21, 421.10123pt x 597.50829pt>
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 21>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page21 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 21>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page21 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 21>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page21 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+ [64
+
+<../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf>]
+<../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, id=666, page=22, 421.10123pt x 597.50829pt>
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 22>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page22 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 22>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page22 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 22>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page22 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+ [65
+
+<../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf>]
+<../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, id=671, page=23, 421.10123pt x 597.50829pt>
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 23>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page23 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 23>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page23 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+File: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf Graphic file (type pdf)
+<use ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf, page 23>
+Package luatex.def Info: ../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf , page23 used on input line 58.
+(luatex.def)             Requested size: 596.05956pt x 845.75989pt.
+ [66
+
+<../../../../../materials/Tell_Me_an_Ending/Tell_Me_an_Ending.pdf>]
+<../../../../../materials/How_We_Feel_About_Robots/How_We_Feel_About_Robots.pdf, id=677, 597.50829pt x 845.04709pt>
+File: ../../../../../materials/How_We_Feel_About_Robots/How_We_Feel_About_Robots.pdf Graphic file (type pdf)
+<use ../../../../../materials/How_We_Feel_About_Robots/How_We_Feel_About_Robots.pdf>
+Package luatex.def Info: ../../../../../materials/How_We_Feel_About_Robots/How_We_Feel_About_Robots.pdf  used on input line 59.
+(luatex.def)             Requested size: 597.50682pt x 845.04503pt.
+<../../../../../materials/How_We_Feel_About_Robots/How_We_Feel_About_Robots.pdf, id=679, page=1, 597.50829pt x 845.04709pt>
+File: ../../../../../materials/How_We_Feel_About_Robots/How_We_Feel_About_Robots.pdf Graphic file (type pdf)
+<use ../../../../../materials/How_We_Feel_About_Robots/How_We_Feel_About_Robots.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/How_We_Feel_About_Robots/How_We_Feel_About_Robots.pdf , page1 used on input line 59.
+(luatex.def)             Requested size: 597.50682pt x 845.04503pt.
+File: ../../../../../materials/How_We_Feel_About_Robots/How_We_Feel_About_Robots.pdf Graphic file (type pdf)
+<use ../../../../../materials/How_We_Feel_About_Robots/How_We_Feel_About_Robots.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/How_We_Feel_About_Robots/How_We_Feel_About_Robots.pdf , page1 used on input line 59.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/How_We_Feel_About_Robots/How_We_Feel_About_Robots.pdf Graphic file (type pdf)
+<use ../../../../../materials/How_We_Feel_About_Robots/How_We_Feel_About_Robots.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/How_We_Feel_About_Robots/How_We_Feel_About_Robots.pdf , page1 used on input line 59.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/How_We_Feel_About_Robots/How_We_Feel_About_Robots.pdf Graphic file (type pdf)
+<use ../../../../../materials/How_We_Feel_About_Robots/How_We_Feel_About_Robots.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/How_We_Feel_About_Robots/How_We_Feel_About_Robots.pdf , page1 used on input line 59.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/How_We_Feel_About_Robots/How_We_Feel_About_Robots.pdf Graphic file (type pdf)
+<use ../../../../../materials/How_We_Feel_About_Robots/How_We_Feel_About_Robots.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/How_We_Feel_About_Robots/How_We_Feel_About_Robots.pdf , page1 used on input line 59.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+ [67
+
+<../../../../../materials/How_We_Feel_About_Robots/How_We_Feel_About_Robots.pdf>]
+<../../../../../materials/How_We_Feel_About_Robots/How_We_Feel_About_Robots.pdf, id=716, page=2, 597.50829pt x 845.04709pt>
+File: ../../../../../materials/How_We_Feel_About_Robots/How_We_Feel_About_Robots.pdf Graphic file (type pdf)
+<use ../../../../../materials/How_We_Feel_About_Robots/How_We_Feel_About_Robots.pdf, page 2>
+Package luatex.def Info: ../../../../../materials/How_We_Feel_About_Robots/How_We_Feel_About_Robots.pdf , page2 used on input line 59.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/How_We_Feel_About_Robots/How_We_Feel_About_Robots.pdf Graphic file (type pdf)
+<use ../../../../../materials/How_We_Feel_About_Robots/How_We_Feel_About_Robots.pdf, page 2>
+Package luatex.def Info: ../../../../../materials/How_We_Feel_About_Robots/How_We_Feel_About_Robots.pdf , page2 used on input line 59.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/How_We_Feel_About_Robots/How_We_Feel_About_Robots.pdf Graphic file (type pdf)
+<use ../../../../../materials/How_We_Feel_About_Robots/How_We_Feel_About_Robots.pdf, page 2>
+Package luatex.def Info: ../../../../../materials/How_We_Feel_About_Robots/How_We_Feel_About_Robots.pdf , page2 used on input line 59.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+ [68
+
+<../../../../../materials/How_We_Feel_About_Robots/How_We_Feel_About_Robots.pdf>]
+<../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf, id=721, 597.50829pt x 845.04709pt>
+File: ../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf Graphic file (type pdf)
+<use ../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf>
+Package luatex.def Info: ../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf  used on input line 60.
+(luatex.def)             Requested size: 597.50682pt x 845.04503pt.
+<../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf, id=723, page=1, 597.50829pt x 845.04709pt>
+File: ../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf Graphic file (type pdf)
+<use ../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf , page1 used on input line 60.
+(luatex.def)             Requested size: 597.50682pt x 845.04503pt.
+File: ../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf Graphic file (type pdf)
+<use ../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf , page1 used on input line 60.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf Graphic file (type pdf)
+<use ../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf , page1 used on input line 60.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf Graphic file (type pdf)
+<use ../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf , page1 used on input line 60.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf Graphic file (type pdf)
+<use ../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf , page1 used on input line 60.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+
+[69
+
+<../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf>]
+<../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf, id=752, page=2, 597.50829pt x 845.04709pt>
+File: ../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf Graphic file (type pdf)
+<use ../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf, page 2>
+Package luatex.def Info: ../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf , page2 used on input line 60.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf Graphic file (type pdf)
+<use ../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf, page 2>
+Package luatex.def Info: ../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf , page2 used on input line 60.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf Graphic file (type pdf)
+<use ../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf, page 2>
+Package luatex.def Info: ../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf , page2 used on input line 60.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+ [70
+
+<../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf>]
+<../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf, id=757, page=3, 597.50829pt x 845.04709pt>
+File: ../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf Graphic file (type pdf)
+<use ../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf, page 3>
+Package luatex.def Info: ../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf , page3 used on input line 60.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf Graphic file (type pdf)
+<use ../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf, page 3>
+Package luatex.def Info: ../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf , page3 used on input line 60.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf Graphic file (type pdf)
+<use ../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf, page 3>
+Package luatex.def Info: ../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf , page3 used on input line 60.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+ [71
+
+<../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf>]
+<../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf, id=763, page=4, 597.50829pt x 845.04709pt>
+File: ../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf Graphic file (type pdf)
+<use ../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf, page 4>
+Package luatex.def Info: ../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf , page4 used on input line 60.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf Graphic file (type pdf)
+<use ../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf, page 4>
+Package luatex.def Info: ../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf , page4 used on input line 60.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf Graphic file (type pdf)
+<use ../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf, page 4>
+Package luatex.def Info: ../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf , page4 used on input line 60.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+ [72
+
+<../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf>]
+<../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf, id=768, page=5, 597.50829pt x 845.04709pt>
+File: ../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf Graphic file (type pdf)
+<use ../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf, page 5>
+Package luatex.def Info: ../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf , page5 used on input line 60.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf Graphic file (type pdf)
+<use ../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf, page 5>
+Package luatex.def Info: ../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf , page5 used on input line 60.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf Graphic file (type pdf)
+<use ../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf, page 5>
+Package luatex.def Info: ../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf , page5 used on input line 60.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+ [73
+
+<../../../../../materials/Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf>]
+<../../../../../materials/Settled_In/Settled_In.pdf, id=773, 597.50829pt x 845.04709pt>
+File: ../../../../../materials/Settled_In/Settled_In.pdf Graphic file (type pdf)
+<use ../../../../../materials/Settled_In/Settled_In.pdf>
+Package luatex.def Info: ../../../../../materials/Settled_In/Settled_In.pdf  used on input line 61.
+(luatex.def)             Requested size: 597.50682pt x 845.04503pt.
+<../../../../../materials/Settled_In/Settled_In.pdf, id=775, page=1, 597.50829pt x 845.04709pt>
+File: ../../../../../materials/Settled_In/Settled_In.pdf Graphic file (type pdf)
+<use ../../../../../materials/Settled_In/Settled_In.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/Settled_In/Settled_In.pdf , page1 used on input line 61.
+(luatex.def)             Requested size: 597.50682pt x 845.04503pt.
+File: ../../../../../materials/Settled_In/Settled_In.pdf Graphic file (type pdf)
+<use ../../../../../materials/Settled_In/Settled_In.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/Settled_In/Settled_In.pdf , page1 used on input line 61.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/Settled_In/Settled_In.pdf Graphic file (type pdf)
+<use ../../../../../materials/Settled_In/Settled_In.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/Settled_In/Settled_In.pdf , page1 used on input line 61.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/Settled_In/Settled_In.pdf Graphic file (type pdf)
+<use ../../../../../materials/Settled_In/Settled_In.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/Settled_In/Settled_In.pdf , page1 used on input line 61.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/Settled_In/Settled_In.pdf Graphic file (type pdf)
+<use ../../../../../materials/Settled_In/Settled_In.pdf, page 1>
+Package luatex.def Info: ../../../../../materials/Settled_In/Settled_In.pdf , page1 used on input line 61.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+ [74
+
+<../../../../../materials/Settled_In/Settled_In.pdf>]
+<../../../../../materials/Settled_In/Settled_In.pdf, id=790, page=2, 597.50829pt x 845.04709pt>
+File: ../../../../../materials/Settled_In/Settled_In.pdf Graphic file (type pdf)
+<use ../../../../../materials/Settled_In/Settled_In.pdf, page 2>
+Package luatex.def Info: ../../../../../materials/Settled_In/Settled_In.pdf , page2 used on input line 61.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/Settled_In/Settled_In.pdf Graphic file (type pdf)
+<use ../../../../../materials/Settled_In/Settled_In.pdf, page 2>
+Package luatex.def Info: ../../../../../materials/Settled_In/Settled_In.pdf , page2 used on input line 61.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/Settled_In/Settled_In.pdf Graphic file (type pdf)
+<use ../../../../../materials/Settled_In/Settled_In.pdf, page 2>
+Package luatex.def Info: ../../../../../materials/Settled_In/Settled_In.pdf , page2 used on input line 61.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+ [75
+
+<../../../../../materials/Settled_In/Settled_In.pdf>]
+<../../../../../materials/Settled_In/Settled_In.pdf, id=795, page=3, 597.50829pt x 845.04709pt>
+File: ../../../../../materials/Settled_In/Settled_In.pdf Graphic file (type pdf)
+<use ../../../../../materials/Settled_In/Settled_In.pdf, page 3>
+Package luatex.def Info: ../../../../../materials/Settled_In/Settled_In.pdf , page3 used on input line 61.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/Settled_In/Settled_In.pdf Graphic file (type pdf)
+<use ../../../../../materials/Settled_In/Settled_In.pdf, page 3>
+Package luatex.def Info: ../../../../../materials/Settled_In/Settled_In.pdf , page3 used on input line 61.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/Settled_In/Settled_In.pdf Graphic file (type pdf)
+<use ../../../../../materials/Settled_In/Settled_In.pdf, page 3>
+Package luatex.def Info: ../../../../../materials/Settled_In/Settled_In.pdf , page3 used on input line 61.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+ [76
+
+<../../../../../materials/Settled_In/Settled_In.pdf>]
+<../../../../../materials/Settled_In/Settled_In.pdf, id=800, page=4, 597.50829pt x 845.04709pt>
+File: ../../../../../materials/Settled_In/Settled_In.pdf Graphic file (type pdf)
+<use ../../../../../materials/Settled_In/Settled_In.pdf, page 4>
+Package luatex.def Info: ../../../../../materials/Settled_In/Settled_In.pdf , page4 used on input line 61.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/Settled_In/Settled_In.pdf Graphic file (type pdf)
+<use ../../../../../materials/Settled_In/Settled_In.pdf, page 4>
+Package luatex.def Info: ../../../../../materials/Settled_In/Settled_In.pdf , page4 used on input line 61.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+File: ../../../../../materials/Settled_In/Settled_In.pdf Graphic file (type pdf)
+<use ../../../../../materials/Settled_In/Settled_In.pdf, page 4>
+Package luatex.def Info: ../../../../../materials/Settled_In/Settled_In.pdf , page4 used on input line 61.
+(luatex.def)             Requested size: 597.53416pt x 845.08371pt.
+ [77
+
+<../../../../../materials/Settled_In/Settled_In.pdf>] (./kernetekster_8P88en.aux)
+ ***********
+LaTeX2e <2025-11-01>
+L3 programming layer <2026-01-19>
+ ***********
+Package rerunfilecheck Info: File `kernetekster_8P88en.out' has not changed.
+(rerunfilecheck)             Checksum: 0D966689005CD9808BE4A709B76D2C27;4458.
+)
+
+Here is how much of LuaTeX's memory you used:
+ 15266 strings out of 476076
+ 100000,794899 words of node,token memory allocated
+ 466 words of node memory still in use:
+   4 hlist, 1 vlist, 1 rule, 4 glue, 3 kern, 1 glyph, 9 attribute, 53 glue_spec, 5 attribute_list, 1 write nodes
+   avail lists: 2:550,3:172,4:62,5:284,6:63,7:2074,8:1,9:258,10:4,11:164
+ 36589 multiletter control sequences out of 65536+600000
+ 33 fonts using 2398943 bytes
+ 73i,17n,87p,459b,507s stack positions out of 10000i,1000n,20000p,200000b,200000s
+</usr/local/texlive/2026basic/texmf-dist/fonts/opentype/public/lm/lmroman10-bold.otf></usr/local/texlive/2026basic/texmf-dist/fonts/opentype/public/lm/lmroman10-italic.otf></usr/local/texlive/2026basic/texmf-dist/fonts/opentype/public/lm/lmroman10-regular.otf></usr/local/texlive/2026basic/texmf-dist/fonts/opentype/public/lm/lmroman12-regular.otf></usr/local/texlive/2026basic/texmf-dist/fonts/opentype/public/lm/lmroman12-bold.otf>
+Output written on kernetekster_8P88en.pdf (77 pages, 1010531 bytes).
+
+PDF statistics: 845 PDF objects out of 1000 (max. 8388607)
+ 532 compressed objects within 6 object streams
+ 95 named destinations out of 1000 (max. 1048576)
+ 129 words of extra memory for PDF output out of 10000 (max. 100000000)
+

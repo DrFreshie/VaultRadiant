@@ -1,0 +1,63 @@
+%! TeX program = lualatex
+% Byg i Neovim med <localleader>ll (:VimtexCompile).
+% PDF'en bygges i samme mappe som denne fil.
+\documentclass[11pt,a4paper]{article}
+\usepackage[danish]{babel}
+\usepackage{fontspec}
+\usepackage[margin=25mm]{geometry}
+\usepackage{pdfpages}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Kernetekster — Engelsk B — 8P87En},pdfauthor={Anders Ravnholt Thaysen}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.6em}
+\newcommand{\tekst}[2]{%
+  \includepdf[pages=-,pagecommand={},addtotoc={1,subsection,2,{#1},tekst-\thetekstnummer}]{../../../../../materials/#2}%
+  \stepcounter{tekstnummer}%
+}
+\newcounter{tekstnummer}
+\setcounter{tekstnummer}{1}
+\setcounter{secnumdepth}{0}
+\begin{document}
+\begin{titlepage}
+\vspace*{2cm}
+{\Huge\bfseries Kernetekster\par}
+\bigskip
+{\Large Engelsk B — 8P87En\par}
+\bigskip
+Frederiksberg VUC \& STX\par
+Undervisningsbeskrivelse: december 2026
+\vfill
+Følgende "tekster" er også kernestof, men er ikke med i denne samling.
+\begin{itemize}
+\item \textit{What Remains of Edith Finch} (videospil).
+\item \textit{Severance} (tv-uddrag).
+\item \textit{S-Town} (podcast).
+\item Carys Davies: \textit{West} (roman).
+\item \textit{Lovecraft Country}, episode 1 (tv).
+\item \textit{Black Mirror: Be Right Back}, S02E01 (tv).
+\item Tillie Walden: \href{www.onasunbeam.com}{\textit{On a Sunbeam}} (graphic novel, uddrag).
+\item \textit{The Mandalorian}, S01E01 (tv).
+\end{itemize}
+Tekster til South Africa-forløbet kan findes på \href{https://app.edaptio.com/groups/857483/courses/62863}{edaptio}.
+\end{titlepage}
+\setcounter{page}{2}
+\tableofcontents
+\clearpage
+\phantomsection
+\addcontentsline{toc}{section}{Forløb 1: Identity}
+\tekst{Paul Laurence Dunbar: We Wear the Mask}{We_Wear_the_Mask/We_Wear_the_Mask.pdf}
+\tekst{Emily Esfahani Smith: The Two Kinds of Stories We Tell Ourselves}{The_two_kinds_of_stories_we_tell_ourselves/The_two_kinds_of_stories_we_tell_ourselves.pdf}
+\tekst{Lord Dunsany: The Coronation of Mr. Thomas Shap}{The_Coronation_of_Mr_Thomas_Shap/The_Coronation_of_Mr_Thomas_Shap.pdf}
+\tekst{Silvia de Couët: The Fly Nobody Programmed}{The_Fly_Nobody_Programmed/The_Fly_Nobody_Programmed.pdf}
+\phantomsection
+\addcontentsline{toc}{section}{Forløb 2: The American South}
+\tekst{Hunter S. Thompson: The Kentucky Derby Is Decadent and Depraved}{The_Kentucky_Derby_is_Decadent_and_Depraved/The_Kentucky_Derby_is_Decadent_and_Depraved.pdf}
+\tekst{Mark Twain: The Adventures of Huckleberry Finn (kapitel 1–2)}{The_Adventures_of_Huckleberry_Finn/The_Adventures_of_Huckleberry_Finn.pdf}
+\phantomsection
+\addcontentsline{toc}{section}{Forløb 3: The Future Is Written}
+\tekst{Aldous Huxley: Brave New World (kapitel 1)}{Brave_New_World/Brave_New_World.pdf}
+\tekst{T. Coraghessan Boyle: The Relive Box}{The_Relive_Box/The_Relive_box.pdf}
+\tekst{Louisa Hall: How We Feel About Robots That Feel}{How_We_Feel_About_Robots/How_We_Feel_About_Robots.pdf}
+\tekst{George W. Bush: Remarks on US Space Policy}{Remarks_on_US_Space_Policy/Remarks_on_US_Space_Policy.pdf}
+\tekst{Tim Dudenhoefer: Settled In}{Settled_In/Settled_In.pdf}
+\end{document}

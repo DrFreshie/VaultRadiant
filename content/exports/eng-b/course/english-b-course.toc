@@ -1,0 +1,67 @@
+\contentsline {chapter}{1. Identity}{3}{section*.2}%
+\contentsline {section}{1. Who am I?}{5}{section*.3}%
+\contentsline {section}{2. Masks}{7}{section*.4}%
+\contentsline {section}{3. Identity of things}{11}{section*.5}%
+\contentsline {section}{4. Influencers}{16}{section*.6}%
+\contentsline {section}{5. The stories that shape us}{20}{section*.7}%
+\contentsline {section}{6. Secret posts}{22}{section*.8}%
+\contentsline {section}{7. Flights of fancy}{25}{section*.9}%
+\contentsline {section}{8. Mechanical labour}{28}{section*.10}%
+\contentsline {section}{9. Split in two}{30}{section*.11}%
+\contentsline {section}{10. The curse of stories}{33}{section*.12}%
+\contentsline {section}{11. Your story}{37}{section*.13}%
+\contentsline {chapter}{2. The American South}{39}{section*.14}%
+\contentsline {section}{1. Truthfully southern}{41}{section*.15}%
+\contentsline {section}{2. Truly southern}{44}{section*.16}%
+\contentsline {section}{3. S-Town}{46}{section*.17}%
+\contentsline {section}{4. Down the river}{48}{section*.18}%
+\contentsline {section}{5. Down the River II}{50}{section*.19}%
+\contentsline {section}{6. West}{52}{section*.20}%
+\contentsline {section}{7. West II}{58}{section*.21}%
+\contentsline {section}{8. West IV}{62}{section*.22}%
+\contentsline {section}{9. West V}{65}{section*.23}%
+\contentsline {section}{10. Reading}{67}{section*.24}%
+\contentsline {section}{11. reading cirle}{68}{section*.25}%
+\contentsline {section}{12. West VIII}{69}{section*.26}%
+\contentsline {chapter}{3. South Africa}{70}{section*.27}%
+\contentsline {chapter}{4. The Future Is Written}{72}{section*.28}%
+\contentsline {section}{1. Brave New World}{74}{section*.29}%
+\contentsline {section}{2. Brave New World II}{77}{section*.30}%
+\contentsline {section}{3. The Relive Box}{80}{section*.31}%
+\contentsline {section}{4. Be Right Back}{83}{section*.32}%
+\contentsline {section}{5. Space Politics}{86}{section*.33}%
+\contentsline {section}{6. Unknown Territory}{89}{section*.34}%
+\contentsline {section}{7. On a Sunbeam}{93}{section*.35}%
+\contentsline {chapter}{Worksheets}{96}{section*.36}%
+\contentsline {subsection}{\numberline {0.0.1}\ignorespaces Who are you?}{97}{subsection.0.0.1}%
+\contentsline {subsection}{\numberline {0.0.2}\ignorespaces Identity in context}{102}{subsection.0.0.2}%
+\contentsline {subsection}{\numberline {0.0.3}\ignorespaces Prelude - pacing questions}{103}{subsection.0.0.3}%
+\contentsline {subsection}{\numberline {0.0.4}\ignorespaces Molly's chapter - pacing questions}{105}{subsection.0.0.4}%
+\contentsline {subsection}{\numberline {0.0.5}\ignorespaces Molly's Room}{107}{subsection.0.0.5}%
+\contentsline {subsection}{\numberline {0.0.6}\ignorespaces Barbara's chapter}{108}{subsection.0.0.6}%
+\contentsline {subsection}{\numberline {0.0.7}\ignorespaces Calvin and Odin - pacing questions}{110}{subsection.0.0.7}%
+\contentsline {subsection}{\numberline {0.0.8}\ignorespaces Walter's chapter}{112}{subsection.0.0.8}%
+\contentsline {subsection}{\numberline {0.0.9}\ignorespaces Lewis - pacing questions}{114}{subsection.0.0.9}%
+\contentsline {subsection}{\numberline {0.0.10}\ignorespaces Edith - pacing questions}{115}{subsection.0.0.10}%
+\contentsline {subsection}{\numberline {0.0.11}\ignorespaces Verb Phrases — Worksheet}{117}{subsection.0.0.11}%
+\contentsline {subsection}{\numberline {0.0.12}\ignorespaces Thompson Rhetorical Constraints — Worksheet}{119}{subsection.0.0.12}%
+\contentsline {subsection}{\numberline {0.0.13}\ignorespaces S-town — Worksheet}{120}{subsection.0.0.13}%
+\contentsline {subsection}{\numberline {0.0.14}\ignorespaces Huckleberry Finn — Worksheet}{121}{subsection.0.0.14}%
+\contentsline {subsection}{\numberline {0.0.15}\ignorespaces Huckleberry Finn Worksheet 2}{123}{subsection.0.0.15}%
+\contentsline {subsection}{\numberline {0.0.16}\ignorespaces Huckleberry Finn ch 2 substantiver-half a crossword}{125}{subsection.0.0.16}%
+\contentsline {subsection}{\numberline {0.0.17}\ignorespaces subject verb agreement — Worksheet}{128}{subsection.0.0.17}%
+\contentsline {subsection}{\numberline {0.0.18}\ignorespaces west half crossword}{132}{subsection.0.0.18}%
+\contentsline {subsection}{\numberline {0.0.19}\ignorespaces West Active Passive}{134}{subsection.0.0.19}%
+\contentsline {subsection}{\numberline {0.0.20}\ignorespaces Brave New World — Worksheet}{136}{subsection.0.0.20}%
+\contentsline {subsection}{\numberline {0.0.21}\ignorespaces Brave New World II — Worksheet}{138}{subsection.0.0.21}%
+\contentsline {subsection}{\numberline {0.0.22}\ignorespaces The Relive Box — Worksheet}{139}{subsection.0.0.22}%
+\contentsline {subsection}{\numberline {0.0.23}\ignorespaces US Space Policy — Worksheet}{141}{subsection.0.0.23}%
+\contentsline {chapter}{Notes}{142}{section*.37}%
+\contentsline {section}{How to analyse..}{143}{section*.38}%
+\contentsline {section}{Cinematic techniques}{145}{section*.39}%
+\contentsline {section}{The FLIRT model}{146}{section*.40}%
+\contentsline {section}{The ACE model}{147}{section*.41}%
+\contentsline {section}{Bloom's taxonomy}{148}{section*.42}%
+\contentsline {section}{The rhetorical situation}{149}{section*.43}%
+\contentsline {section}{Rhetorical devices}{150}{section*.44}%
+\contentsline {section}{Modes of appeal}{151}{section*.45}%

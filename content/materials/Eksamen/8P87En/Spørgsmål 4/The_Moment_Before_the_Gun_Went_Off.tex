@@ -1,0 +1,162 @@
+ %! TeX program = lualatex
+\documentclass[10pt,a4paper]{article}
+	
+	\usepackage{amsmath,amssymb,amsthm,mathtools,amsfonts}
+	\usepackage{breqn}
+	\usepackage[utf8]{inputenc}
+	\usepackage[english]{babel}
+	\usepackage[T1]{fontenc}
+	
+	%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% Fonts
+	
+	\usepackage{fontspec}
+	\setmainfont[Numbers=OldStyle]{EB Garamond}
+	\newfontfamily\plantinc[Numbers=OldStyle]{Plantin MT Pro Bold Condensed}
+	\newfontfamily\plantinsb{Plantin MT Pro Semibold}
+	\newfontfamily\garamond[Numbers=OldStyle]{EB Garamond}
+	\newfontfamily\plantin[Numbers=OldStyle]{Plantin MT Pro}
+	\newfontfamily\quotefont[Ligatures=TeX]{Linux Libertine O}
+	
+	%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% Colors
+	
+	\usepackage{xcolor}
+  \usepackage{transparent}
+	
+	\definecolor{frbblue}{RGB}{47, 88, 109}
+	\definecolor{hgred}{RGB}{140, 10, 10}
+	\definecolor{frbgreenl}{RGB}{162, 202, 137}
+	\definecolor{frbgreen}{RGB}{28, 85, 66}
+	\definecolor{frbgrey}{RGB}{243, 245, 242}
+	
+	
+	%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% Other Graphics
+	
+	\usepackage{graphicx}
+	\graphicspath{{./img/}}
+	\usepackage{tikz}
+	\usepackage{placeins}
+	\usepackage[modulo]{lineno}
+	%\usepackage{geometry}
+	
+	\usepackage[pdfborder={0 0 0}]{hyperref} %% Ingen firkant rundt om referencer
+
+	\usepackage{multicol}
+	\usepackage{cellspace}
+		\setlength\cellspacetoplimit{100pt}
+		\setlength\cellspacebottomlimit{100pt}
+	\usepackage{tabularx}
+		\newcolumntype{b}{>{\hsize=\hsize}>{\centering\arraybackslash}X}
+	\usepackage{siunitx}
+	\usepackage{cellspace}
+		\setlength\cellspacetoplimit{4pt}
+		\setlength\cellspacebottomlimit{4pt}
+	
+	\usepackage{enumitem}% better controls with enumerating
+	\usepackage{wrapfig}
+		%\setlength{\wrapoverhang}{\marginparwidth}
+		%\addtolength{\wrapoverhang}{\marginparsep}
+		\setlength{\columnsep}{0pt}
+		\setlength{\intextsep}{-10pt}
+	\usepackage{caption}
+	%\usepackage{dirtytalk}
+	%\usepackage{tasks}
+	
+	
+
+	\setlength{\parskip}{0.5\baselineskip}
+	\setlength{\parindent}{0cm}
+	
+	\setlist[enumerate]{label=\alph*),left=20pt}
+	%\setlist[enumerate]{leftmargin=\parindent}
+	%\setlist[enumerate]{nosep}
+	
+	\usepackage{lipsum}
+	\usepackage{comment}
+	
+	%\reversemarginpar
+	
+	%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% New commands
+	
+	\newcommand\svar[1]{\newline\textcolor{red}{\textbf{Svar}\\#1}}
+	
+	\newcommand*\quotesize{20}
+	\newcommand*{\openquote}
+		{\tikz[remember picture,overlay,xshift=-3ex,yshift=-0ex]
+			\node (OQ) {\quotefont\fontsize{\quotesize}{\quotesize}\selectfont``};\kern0pt}
+
+	\newcommand*{\closequote}[1]
+		{\tikz[remember picture,overlay,xshift=2ex,yshift={#1}]
+			\node (CQ) {\quotefont\fontsize{\quotesize}{\quotesize}\selectfont''};}
+			
+	\newcommand{\qm}[1]{‘‘#1”}
+	\newcommand{\iquote}[1]{\begin{quote}\itshape \openquote#1\hfill\closequote{0ex} \end{quote}}
+
+	\newcommand{\source}[1]{\footnote{Source: \href{#1}{#1}}}
+	
+	\newcommand{\glos}[3]{\dotuline{#1}\marginpar{\scriptsize\textit{#3} #2}}
+	
+	\newcommand{\subtitle}[1]{\vspace{10pt}\newline\normalsize\plantin #1}
+	
+	%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% Sections
+	
+	\usepackage{titlesec}
+	\titleformat{\subsection}{\color{hgred}\plantinc\large}{}{}{}
+	
+	\usepackage{titling}
+	\setlength{\droptitle}{-12ex}
+	\pretitle{\begin{flushleft}\plantinc\huge\color{frbblue}}
+	\posttitle{\par\end{flushleft}}
+	\preauthor{\begin{flushleft}\Large}
+	\postauthor{\end{flushleft}}
+	\predate{\begin{flushleft}}
+	\postdate{\end{flushleft}}
+	
+	\setcounter{secnumdepth}{0}
+	
+	%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% Header & Footer
+	
+	\usepackage{bigfoot}
+	\DeclareNewFootnote{a}
+		\renewcommand{\thefootnotea}{\fnsymbol{footnotea}}
+			\newcommand{\footnotes}[1]{\footnotea[2]{#1}} % here you can specify what symbol you want in footnotes
+			\newcommand{\footnoted}[1]{\footnotea[3]{#1}} % for a second footnote on a page
+			\MakePerPage{footnotes}
+	
+			%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% Document
+
+\begin{document}
+\title{The Moment Before the Gun Went Off}
+\date{1988}
+\author{Nadine Gordimer}
+\maketitle
+
+\linenumbers\noindent Marais Van der Vyver shot one of his farm labourers, dead. An accident.
+
+There are accidents with guns every day of the week: children playing a fatal game with a father's revolver in the cities where guns are domestic objects, and hunting mishaps like this one, in the country. But these won't be reported all over the world. Van der Vyver knows his will be. He knows that the story of the Afrikaner farmer - a regional Party leader and Commandant of the local security commando - he, shooting a black man who worked for him will fit exactly their version of South Africa. It's made for them. They'll be able to use it in their boycott and divestment campaigns. It'll be another piece of evidence in their truth about the country. The papers at home will quote the story as it has appeared in the overseas press, and in the back-and-forth he and the black man will become those crudely-drawn figures on anti-apartheid banners, units in statistics of white brutality against the blacks quoted at United Nations - he, whom they will gleefully call 'a leading member' of the ruling Party.
+
+People in the farming community understand how he must feel. […]
+
+They know, reading the Sunday papers, that when Van der Vyver is quoted saying he is 'terribly shocked', he will 'look after the wife and children', none of those Americans and English, and none of those people at home who want to destroy the white man's power will believe him. And how they will sneer when he even says of the farm boy (according to one paper, if you can trust any of those reporters), 'He was my friend. I always took him hunting with me: Those city and overseas people don't know it's true: farmers usually have one particular black boy they like to take along with them in the lands: you could call it a kind of friend, yes, friends are not only your own white people, like yourself, you take into your house, pray with in church and work with on the Party committee. But how can those others know that? They don't want to know it. They think all blacks are like the big-mouth agitators in town. And Van der Vyver's face, in the photographs, strangely opened by distress - everyone in the district remembers Marais Van der Vyver as a little boy who would go away and hide himself if he caught you smiling at him. And everyone knows him now as a man who hides any change of expression round his mouth behind a thick, soft moustache, and in his eyes, by always looking at some object in hand, while concentrating on what he is saying, or while listening to you. It just goes to show what shock can do. When you look at the newspaper photographs you feel like apologising; as if you had started in on some room where you should not be.
+
+There will be an inquiry. […] He made a statement when he arrived at the police station with the dead man in his bakkie.\footnote{Bakkie: South African term for pickup truck.}
+
+Captain Beetge knows him well, of course; he gave him brandy. He was shaking, this big, calm, clever son of Willem Van der Vyver, who inherited the old man's best farm. The black was stone dead. Nothing to be done for him. Beetge will not tell anyone that after the brandy, Van der Vyver wept. He sobbed, snot running onto his hands, like a dirty kid. The Captain was ashamed for him, and walked out to give him a chance to recover himself.
+
+Marais Van der Vyver had left his house at three in the afternoon […]. As usual, he called at his shed workshop to pick up Lucas, a twenty-year-old farmhand who had shown mechanical aptitude and whom Van der Vyver himself had taught to maintain tractors and other farm machinery. He hooted. And Lucas followed the familiar routine, jumping onto the back of the truck. He liked to travel standing up there, spotting game before his employer did. He would lean forward, braced against the cab below him.
+
+[...]
+
+Since his father died […] no-one had used the rifle and so when he took it from a cupboard he was sure it was not loaded. His father had never allowed a loaded gun in the house. He himself had been taught since childhood never to ride with a loaded weapon in a vehicle. But this gun was loaded. On a dirt track, Lucas thumped his fist on the cab roof three times to signal: look left. Having seen the white ripple marked flank of a Kudu\footnote{Kudu: a species of African antelope.}, and its fine horns raking through disguising bush, Van der Vyver drove rather fast over a pot-hole. The jolt fired the rifle. Upright, it was pointing straight through the cab roof at the head of Lucas...
+
+[...]
+
+It is the young wife who rolls her head and cries like a child, sobbing on the breast of this relative and that. All present work for Van der Vyver or are the families of those who work. And in the weeding and harvest seasons, the women and children work for him, too, carried - wrapped in their blankets, on a truck, singing - at sunrise to the fields. The dead man's mother is a woman who can't be more than in her late thirties […] but she is heavily mature in a black dress between her own parents, who were already working for old Van der Vyver […]. She does not look up, she does not look at Van der Vyver, whose gun went off in the truck. She stares at the grave. Nothing will make her look up, there need be no fear that she will look up, at him. His wife, Alida, is beside him. To show the proper respect, as for any white funeral, she is wearing the navy-blue-and-cream hat she wears to church this summer. She is always supportive, although he doesn't seem to notice it. […] He does not let her clothing, or that of anyone else gathered closely, make contact with him. He, too, stares at the grave. The dead man's mother and he stare at the grave in communication like that between the black man outside and the white man inside the cab before the gun went off.
+
+The moment before the gun went off was a moment of high excitement shared through the roof of the cab, as the bullet was to pass, between the young black man outside and the white farmer inside the vehicle. There were such moments, without explanation, between them, although often around the farm the farmer would pass the young man without returning a greeting, as if he did not recognize him. When the bullet went off, what Van der Vyver saw was the Kudu stumble in fright at the report and gallop away. Then he heard the thud behind him, and past the window saw the young man fall out of the vehicle. He was sure he had leapt up and toppled - in fright, like the buck. The farmer was almost laughing with relief, ready to tease, as he opened his door, it did not seem possible that a bullet passing through the roof could have done harm.
+
+The young man did not laugh with him at his own fright. The farmer carried him in his arms, to the truck. He was sure, sure he could not be dead. But the young black man's blood was all over the farmer's clothes, soaking against his flesh as he drove.
+
+How will they ever know, when they file newspaper clippings, evidence, proof, when they look at the photographs and see his face! Guilty! They are right! How will they know, when the police stations burn with all the evidence of what has happened now, and what the law made a crime in the past. How could they know that they do not know - anything. The young black callously shot through the negligence of the white man was not the farmer's boy; he was his son.
+
+\end{document}
+

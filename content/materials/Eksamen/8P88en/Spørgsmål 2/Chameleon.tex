@@ -1,0 +1,154 @@
+ %! TeX program = lualatex
+\documentclass[10pt,a4paper]{article}
+	
+	\usepackage{amsmath,amssymb,amsthm,mathtools,amsfonts}
+	\usepackage{breqn}
+	\usepackage[utf8]{inputenc}
+	\usepackage[danish]{babel}
+	\usepackage[T1]{fontenc}
+	
+	%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% Fonts
+	
+	\usepackage{fontspec}
+	\setmainfont[Numbers=OldStyle]{EB Garamond}
+	\newfontfamily\plantinc[Numbers=OldStyle]{Plantin MT Pro Bold Condensed}
+	\newfontfamily\plantinsb{Plantin MT Pro Semibold}
+	\newfontfamily\garamond[Numbers=OldStyle]{EB Garamond}
+	\newfontfamily\plantin[Numbers=OldStyle]{Plantin MT Pro}
+	\newfontfamily\quotefont[Ligatures=TeX]{Linux Libertine O}
+	
+	%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% Colors
+	
+	\usepackage{xcolor}
+  \usepackage{transparent}
+	
+	\definecolor{frbblue}{RGB}{47, 88, 109}
+	\definecolor{hgred}{RGB}{140, 10, 10}
+	\definecolor{frbgreenl}{RGB}{162, 202, 137}
+	\definecolor{frbgreen}{RGB}{28, 85, 66}
+	\definecolor{frbgrey}{RGB}{243, 245, 242}
+	
+	
+	%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% Other Graphics
+	
+	\usepackage{graphicx}
+	\graphicspath{{./img/}}
+	\usepackage{tikz}
+	\usepackage{placeins}
+	\usepackage[modulo]{lineno}
+	%\usepackage{geometry}
+	
+	\usepackage[pdfborder={0 0 0}]{hyperref} %% Ingen firkant rundt om referencer
+
+	\usepackage{multicol}
+	\usepackage{cellspace}
+		\setlength\cellspacetoplimit{100pt}
+		\setlength\cellspacebottomlimit{100pt}
+	\usepackage{tabularx}
+		\newcolumntype{b}{>{\hsize=\hsize}>{\centering\arraybackslash}X}
+	\usepackage{siunitx}
+	\usepackage{cellspace}
+		\setlength\cellspacetoplimit{4pt}
+		\setlength\cellspacebottomlimit{4pt}
+	
+	\usepackage{enumitem}% better controls with enumerating
+	\usepackage{wrapfig}
+		%\setlength{\wrapoverhang}{\marginparwidth}
+		%\addtolength{\wrapoverhang}{\marginparsep}
+		\setlength{\columnsep}{0pt}
+		\setlength{\intextsep}{-10pt}
+	\usepackage{caption}
+	%\usepackage{dirtytalk}
+	%\usepackage{tasks}
+	
+	
+
+	\setlength{\parskip}{0.5\baselineskip}
+	\setlength{\parindent}{0cm}
+	
+	\setlist[enumerate]{label=\alph*),left=20pt}
+	%\setlist[enumerate]{leftmargin=\parindent}
+	%\setlist[enumerate]{nosep}
+	
+	\usepackage{lipsum}
+	\usepackage{comment}
+	
+	%\reversemarginpar
+	
+	%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% New commands
+	
+	\newcommand\svar[1]{\newline\textcolor{red}{\textbf{Svar}\\#1}}
+	
+	\newcommand*\quotesize{20}
+	\newcommand*{\openquote}
+		{\tikz[remember picture,overlay,xshift=-3ex,yshift=-0ex]
+			\node (OQ) {\quotefont\fontsize{\quotesize}{\quotesize}\selectfont``};\kern0pt}
+
+	\newcommand*{\closequote}[1]
+		{\tikz[remember picture,overlay,xshift=2ex,yshift={#1}]
+			\node (CQ) {\quotefont\fontsize{\quotesize}{\quotesize}\selectfont''};}
+			
+	\newcommand{\qm}[1]{‘‘#1”}
+	\newcommand{\iquote}[1]{\begin{quote}\itshape \openquote#1\hfill\closequote{0ex} \end{quote}}
+
+	\newcommand{\source}[1]{\footnote{Source: \href{#1}{#1}}}
+	
+	\newcommand{\glos}[3]{\dotuline{#1}\marginpar{\scriptsize\textit{#3} #2}}
+	
+	\newcommand{\subtitle}[1]{\vspace{10pt}\newline\normalsize\plantin #1}
+	
+	%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% Sections
+	
+	\usepackage{titlesec}
+	\titleformat{\subsection}{\color{hgred}\plantinc\large}{}{}{}
+	
+	\usepackage{titling}
+	\setlength{\droptitle}{-12ex}
+	\pretitle{\begin{flushleft}\plantinc\huge\color{frbblue}}
+	\posttitle{\par\end{flushleft}}
+	\preauthor{\begin{flushleft}\Large}
+	\postauthor{\end{flushleft}}
+	\predate{\begin{flushleft}}
+	\postdate{\end{flushleft}}
+	
+	\setcounter{secnumdepth}{0}
+	
+	%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% Header & Footer
+	
+	\usepackage{bigfoot}
+	\DeclareNewFootnote{a}
+		\renewcommand{\thefootnotea}{\fnsymbol{footnotea}}
+			\newcommand{\footnotes}[1]{\footnotea[2]{#1}} % here you can specify what symbol you want in footnotes
+			\newcommand{\footnoted}[1]{\footnotea[3]{#1}} % for a second footnote on a page
+			\MakePerPage{footnotes}
+	
+			%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% Document
+
+\begin{document}
+%\pagecolor{FloralWhite}
+\title{Chameleon}
+%\date{\vspace{-3em}} % I tilfældet ingen dato
+\date{2017}
+\author{David L.}
+
+\maketitle
+%\begin{tikzpicture}[remember picture,overlay]
+   % \node[opacity=0.3, anchor=north west,yshift=140pt,xshift=0pt]%
+      % at (current page.north west)
+       % {\includegraphics[scale=0.4]{HG_logo.PNG}};
+%    \end{tikzpicture}
+    
+\linenumbers\noindent High school students are a lot like chameleons. They love to blend into their surroundings. Walk down the halls of a high school and you will see exactly that: students trying to fit in. Similar to chameleons, high school students do it for the same reason—survival. Being singled out is a dangerous thing. In a place where reputation defines you, having anything jeopardize that reputation can prove dreadful. In my freshman year, I was in a group of friends who loved to talk about shoes. Our conversations consisted of shoes, Call of Duty, shoes, girls, shoes, shoes, and school. The more they talked about it, the more I saw sneaker trends everywhere I went. It wasn’t long until I figured out that all the “popular” kids had the most expensive sneakers, more specifically Jordans. Looking down at my plain, worn-out shoes, I knew I was no match. How could I expect to survive high school if I had nothing to show on my feet?
+
+That night, I scrolled through page after page of Jordans. Different designs, different colors, but all well over \$ 100. Which ones were cool? What designs were best? Didn’t that one senior wear these? He got a lot of attention at school. Maybe I should get the same. Nah, probably not. Maybe these? An hour into my search, I finally saw the pair I wanted—the Royal Blue 10s. This pair not only had my favorite color schemes (blue, white and silver) but they were, more importantly, “cool” enough for me to be recognized and accepted. In a jungle of trendsetters I was the chameleon trying to blend in.
+
+I woke up at 7 a.m. on a chilly March Saturday morning. It was the day the Royal Blue 10s were being released.
+
+I waited patiently outside the Champs store for two hours. All the guys around me had \$100+ shoes. They discussed the newest releases and the sneaker trades as I stood there awkwardly in my \$60 Nikes. I felt out of place, and even if I could fit in, I slowly realized I didn’t want to. My thoughts were interrupted by the sound of a door opening. All heads turned toward the employee coming out of the store. Within 30 seconds, those outside in the cold jam-packed into the small store, dollar bills waving in the air. Stealthily sneaking toward the front, I got the shoes, paid, and quickly left with a vibrant smile on my face. Whatever doubt I had before had gone.
+
+That Monday, I wore the shoes for the first time. As I slipped them on, I could feel the soft sole press against the bottom of my foot. The new shoe smell flew up my nose. I could just imagine the look of awe on everyone’s face, the compliments I would get, and most of all, the recognition. With a delicate hand, I wiped off a minor smudge on the side of the right one. A smile hit my face as I laced them up. Perfect.
+
+There was a hop to my step that day and my head was held just a little bit higher. Looking around, I met everyone in the eye expecting to catch one of them staring at my shoes. First period passed. Nothing. Second period passed. Same thing. No compliments or anything. By lunch, I embraced my disappointment. I had imagined that I would be transformed into a new light, but as soon as I stepped through the school door I was still the same old freshman I was the week before. How could that be? I had the Jordans and everything. Were they really worth \$160 and two hours of my time? Not once did I ask myself whether I truly wanted the pair. The shoes didn’t represent who I was, but I had imagined the shoes would help create a better me. What I failed to realize, however, is that when chameleons try to avoid being singled out, they don’t fit into their surroundings. They disappear.
+
+\end{document}
+

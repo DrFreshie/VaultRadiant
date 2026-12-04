@@ -1,0 +1,191 @@
+ %! TeX program = lualatex
+\documentclass[10pt,a4paper]{article}
+	
+	\usepackage{amsmath,amssymb,amsthm,mathtools,amsfonts}
+	\usepackage{breqn}
+	\usepackage[utf8]{inputenc}
+	\usepackage[english]{babel}
+	\usepackage[T1]{fontenc}
+	
+	%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% Fonts
+	
+	\usepackage{fontspec}
+	\setmainfont[Numbers=OldStyle]{EB Garamond}
+	\newfontfamily\plantinc[Numbers=OldStyle]{Plantin MT Pro Bold Condensed}
+	\newfontfamily\plantinsb{Plantin MT Pro Semibold}
+	\newfontfamily\garamond[Numbers=OldStyle]{EB Garamond}
+	\newfontfamily\plantin[Numbers=OldStyle]{Plantin MT Pro}
+	\newfontfamily\quotefont[Ligatures=TeX]{Linux Libertine O}
+	
+	%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% Colors
+	
+	\usepackage{xcolor}
+  \usepackage{transparent}
+	
+	\definecolor{frbblue}{RGB}{47, 88, 109}
+	\definecolor{hgred}{RGB}{140, 10, 10}
+	\definecolor{frbgreenl}{RGB}{162, 202, 137}
+	\definecolor{frbgreen}{RGB}{28, 85, 66}
+	\definecolor{frbgrey}{RGB}{243, 245, 242}
+	
+	
+	%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% Other Graphics
+	
+	\usepackage{graphicx}
+	\graphicspath{{./img/}}
+	\usepackage{tikz}
+	\usepackage{placeins}
+	\usepackage[modulo]{lineno}
+	%\usepackage{geometry}
+	
+	\usepackage[pdfborder={0 0 0}]{hyperref} %% Ingen firkant rundt om referencer
+
+	\usepackage{multicol}
+	\usepackage{cellspace}
+		\setlength\cellspacetoplimit{100pt}
+		\setlength\cellspacebottomlimit{100pt}
+	\usepackage{tabularx}
+		\newcolumntype{b}{>{\hsize=\hsize}>{\centering\arraybackslash}X}
+	\usepackage{siunitx}
+	\usepackage{cellspace}
+		\setlength\cellspacetoplimit{4pt}
+		\setlength\cellspacebottomlimit{4pt}
+	
+	\usepackage{enumitem}% better controls with enumerating
+	\usepackage{wrapfig}
+		%\setlength{\wrapoverhang}{\marginparwidth}
+		%\addtolength{\wrapoverhang}{\marginparsep}
+		\setlength{\columnsep}{0pt}
+		\setlength{\intextsep}{-10pt}
+	\usepackage{caption}
+	%\usepackage{dirtytalk}
+	%\usepackage{tasks}
+	
+	
+
+	\setlength{\parskip}{0.5\baselineskip}
+	\setlength{\parindent}{0cm}
+	
+	\setlist[enumerate]{label=\alph*),left=20pt}
+	%\setlist[enumerate]{leftmargin=\parindent}
+	%\setlist[enumerate]{nosep}
+	
+	\usepackage{lipsum}
+	\usepackage{comment}
+	
+	%\reversemarginpar
+	
+	%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% New commands
+	
+	\newcommand\svar[1]{\newline\textcolor{red}{\textbf{Svar}\\#1}}
+	
+	\newcommand*\quotesize{20}
+	\newcommand*{\openquote}
+		{\tikz[remember picture,overlay,xshift=-3ex,yshift=-0ex]
+			\node (OQ) {\quotefont\fontsize{\quotesize}{\quotesize}\selectfont``};\kern0pt}
+
+	\newcommand*{\closequote}[1]
+		{\tikz[remember picture,overlay,xshift=2ex,yshift={#1}]
+			\node (CQ) {\quotefont\fontsize{\quotesize}{\quotesize}\selectfont''};}
+			
+	\newcommand{\qm}[1]{‘‘#1”}
+	\newcommand{\iquote}[1]{\begin{quote}\itshape \openquote#1\hfill\closequote{0ex} \end{quote}}
+
+	\newcommand{\source}[1]{\footnote{Source: \href{#1}{#1}}}
+	
+	\newcommand{\glos}[3]{\dotuline{#1}\marginpar{\scriptsize\textit{#3} #2}}
+	
+	\newcommand{\subtitle}[1]{\vspace{10pt}\newline\normalsize\plantin #1}
+	
+	%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% Sections
+	
+	\usepackage{titlesec}
+	\titleformat{\subsection}{\color{hgred}\plantinc\large}{}{}{}
+	
+	\usepackage{titling}
+	\setlength{\droptitle}{-12ex}
+	\pretitle{\begin{flushleft}\plantinc\huge\color{frbblue}}
+	\posttitle{\par\end{flushleft}}
+	\preauthor{\begin{flushleft}\Large}
+	\postauthor{\end{flushleft}}
+	\predate{\begin{flushleft}}
+	\postdate{\end{flushleft}}
+	
+	\setcounter{secnumdepth}{0}
+	
+	%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% Header & Footer
+	
+	\usepackage{bigfoot}
+	\DeclareNewFootnote{a}
+		\renewcommand{\thefootnotea}{\fnsymbol{footnotea}}
+			\newcommand{\footnotes}[1]{\footnotea[2]{#1}} % here you can specify what symbol you want in footnotes
+			\newcommand{\footnoted}[1]{\footnotea[3]{#1}} % for a second footnote on a page
+			\MakePerPage{footnotes}
+	
+			%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% Document
+
+\begin{document}
+%\pagecolor{FloralWhite}
+\title{Punchline}
+\date{November 5, 2026}
+\author{Ed Southern}
+
+\maketitle
+%\begin{tikzpicture}[remember picture,overlay]
+   % \node[opacity=0.3, anchor=north west,yshift=140pt,xshift=0pt]%
+      % at (current page.north west)
+       % {\includegraphics[scale=0.4]{HG_logo.PNG}};
+%    \end{tikzpicture}
+    
+\linenumbers\noindent The way my father tells it, the farmer was already drunk when he stumbled through the swinging doors of the Twin City Café. My father never says exactly how the farmer misbehaved because he doesn’t know—he didn’t see or hear it—and because the story isn’t about the farmer but my great-grandmother anyway. She and my great-grandfather owned and ran the café, the culmination and prize of two lifetimes of unrelenting work.
+
+She stood 4’10” and must’ve weighed north of 200 pounds, a gray-haired cannonball of a woman. She had been born in Hart County, Georgia, in 1899, and grew up picking cotton on the family farm. She married my great-grandfather even though her family considered his family “beneath” them. She gave birth to two daughters before they left the farm, and for the rest of the century she’d fuss at any woman she heard complain about pregnancy or childbirth, swearing she’d picked cotton right up until she’d “took sick,” gone in the house, given birth, and gone right back to picking the next day, the baby in a basket beneath a shade tree.
+
+[...]
+
+Whatever it was he wanted, he must have said the wrong thing, or said a thing in the wrong way, because the way my father tells it he heard a bustle and looked up to see my great-grandmother hurtling around the counter and toward the farmer as fast as her short, thick, cotton-picking legs could carry her.
+
+Her great-grandchildren would call her MeeMaw and love her and try to avoid her. Before we’d heard the stories, long before we knew what they meant, we knew—sensed, felt—that she was a mean old woman. At a family wedding years ago, several of us talked about the relief we felt once we were old enough to understand that we were right to have been scared of MeeMaw, that we weren’t unloving children but sensible human beings, attuned to our intuitions.
+
+[...]
+
+The Twin City Café was a respectable place. It closed at six every evening. Its owners were respectable people, God-fearing Baptist churchgoers. My great-grandfather was a Deacon and sang in the church choir.
+
+[...]
+
+My father never told us about the music because our branch was not a musical family, our hands made for curling—to grip tools and bricks, to make fists—rather than spreading across a keyboard or guitar neck. My parents raised me as best as they could and that was far better than most, but I don’t believe I’ll ever forgive them for introducing me to “Tom Dooley” through the Kingston Trio and not Doc Watson. When we got a car with a cassette deck, my father bought a Kingston Trio “Greatest Hits” tape and popped it in for every road trip, singing along with gusto but no notion of the proper key:
+
+\begin{quote}
+Met her on the mountain, there I took her life\\
+Met her on the mountain, stabbed her with my knife
+\end{quote}
+
+I can’t remember not knowing the words to that song, and I can’t remember ever thinking twice about them, nor about the words to “Pretty Polly” or “Cocaine Blues,” nor why Froggy would go a-courtin’ with a sword and a pistol by his side. I can’t remember not knowing that “Tom Dooley” and “Omie Wise” were about women murdered within commuting distance of Winston-Salem, or that “Poor Ellen Smith” was about a woman murdered in Winston-Salem, about a mile from Trade Street, and I can’t remember hearing anyone speak of that without an ain’t-it-cool kind of pride.
+
+My father had the same ain’t-it-cool kind of pride whenever he told us about MeeMaw snatching this drunk tobacco farmer off his stool and throwing him out the swinging doors of the Twin City Café and onto the Trade Street sidewalk. Once MeeMaw had tossed him out, the farmer probably thought to save himself a small measure of dignity, some margin of pride, and so he stood and turned and faced my great-grandmother and said something else to her. My father was standing stunned back in the café, too far away to hear what the man said.
+
+But he saw MeeMaw—again, not even five feet tall—cock her right arm and punch that farmer square in the jaw, right there on the sidewalk of Trade Street, right then in the middle of tobacco market.
+
+The man reeled and sprawled. He fell flat on his belly, his face to the Trade Street pavement. His false teeth landed a few feet away.
+
+The way my father tells it, the last time he told it, the farmer rolled over and sat up and said, “Damn you, woman, you didn’t have to knock my teef out.” The way he told it the first time I remember him telling it, the man still lay flat as he hollered, “My teef! My teef! You knocked my teef out!”
+
+Every time my father tells it, that’s where the story ends. Growing up, I never found it anything but funny. After all, it had a literal punch line.
+
+Who knows or cares what happened to the farmer? Likely, he staggered back into the swirl of tobacco market—with, I hope, his teeth—and sooner or later sobered up, probably in the bed of the pickup truck he’d used to haul his crop to town, and then drove back home to Pfafftown or East Bend, Germanton or Francisco or Pinnacle, or maybe all the way back up the mountain to Deep Gap or Sparta or Galax.
+
+But then maybe his trip to tobacco market got worse: He staggered back into Trade Street’s swirl and onto some back street where he took a knife to the belly, robbed of all that could be taken except maybe his false teeth. Maybe on a certain corner he hired a sex worker on whom to heap abuse, to make him feel like a man again. Maybe he drove home from market, shame hot beneath his pink skin, and gave his wife and children the beating he wished he’d given MeeMaw.
+
+[...]
+
+Violence was shot through my whole hometown. Death was in the crop brought to market every fall. Death was in the air: in the smoke, in the sweet smell of curing tobacco, in the ballads and blues sung on Trade Street, in the heavy-cadenced hymns sung in the church pews, in the fire-and-brimstone sermons.
+
+[...]
+
+MeeMaw smoked at least a pack every day, and took snuff after each meal, and she lived to turn a hundred in December 1999. By then, though, she was more existing than living, a husk of what she’d been. She lived a month more and saw the millennium turn. She’d lived to see the Wright Brothers fly and Apollo 11 land on the moon, though she never believed they really had. She’d lived to meet, or at least sometimes be in the same room with, some of her great-great-grandchildren. I’ve lived long enough to have learned that meanness such as MeeMaw’s is almost always terror in a mask, and long enough to regret never asking her what she was so afraid of, and then enough to understand that she sure as sin wouldn’t and maybe couldn’t have told me. All of her homes, from a North Georgia cotton farm to Trade Street during tobacco market, offered so many horrors in so many forms.
+
+[...]
+
+Today people come into Winston-Salem from Pfafftown and Germanton and Walkertown, now suburbs instead of farm hubs, and they go down to Trade Street for the Gallery Hop every month or the Art Crush every quarter, to not just eat but dine, maybe even to take a yoga or meditation class. The old Reynolds cigarette plants down the hill are home to biotech companies, the spaces that once shipped death all over the world now dedicated to saving lives, and all this is better without argument, without question, but it also seems somehow unreal, like a vape pen versus a cigarette, like a pillow fight versus a punch to the jaw.
+
+\end{document}

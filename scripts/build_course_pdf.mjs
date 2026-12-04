@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Build a printable LaTeX course book from the English C Markdown lessons.
+// Build a printable LaTeX course book from the English Markdown lessons.
 import fs from 'node:fs';
 import path from 'node:path';
 import {execFileSync} from 'node:child_process';
@@ -10,15 +10,23 @@ import remarkRehype from 'remark-rehype';
 import rehypeRaw from 'rehype-raw';
 const root=process.cwd();
 const courseMode=process.argv.includes('--course');
-const unitMetadata={
+const classSlug=process.argv.includes('--eng-b') ? 'eng-b' : 'eng-c';
+const className=classSlug==='eng-b' ? 'English B' : 'English C';
+const classRoot='content/classnotes/'+classSlug;
+const unitMetadata=classSlug==='eng-b' ? {
+ identity:{title:'Identity',cover:'wroef.jpg',description:'Public and private identities, family stories, imagination, and the relationship between work and the self.'},
+ 'the-american-south':{title:'The American South',cover:'1790147314-west.png',description:'Representations of the American South through journalism, podcast storytelling, fiction, and television. Regional identity, freedom, and the American frontier.'},
+ 'south-africa':{title:'South Africa',cover:'south-africa-button.png',description:'Apartheid, resistance, democracy, and reconciliation through historical sources, speeches, fiction, memoir, and film.',overviewOnly:true,courseUrl:'https://app.edaptio.com/groups/857483/courses/62863'},
+ 'the-future-is-written':{title:'The Future Is Written',cover:'Sci-fi-train.png',description:'Science fiction, engineered societies, memory, artificial intelligence, grief, and the politics of space exploration.'},
+} : {
  identity:{title:'Identity',cover:'wroef.jpg',description:'Family, memories, possessions, and the stories we tell. Public and private identities through games, poetry, photography, podcasts, and television.'},
  voice:{title:'Voice',cover:'dolls-house-button.png',description:'Finding your voice and hearing someone else’s. Narrative voices, self-expression, speeches, and the relationship between personal confidence and public responsibility.'},
  'the-future-is-written':{title:'The Future Is Written',cover:'Sci-fi-train.png',description:'Science fiction, memory, artificial intelligence, human relationships, and visions of space exploration.'},
 };
-const units=courseMode ? Object.keys(unitMetadata).map(slug=>'content/classnotes/eng-c/'+slug) : [process.argv[2] || 'content/classnotes/eng-c/the-future-is-written'];
-const lessonCount=units.reduce((sum,unit)=>sum+fs.readdirSync(unit).filter(f=>/^\d.*\.md$/.test(f)).length,0);
-const out=path.resolve(courseMode ? 'content/exports/eng-c/course' : (process.argv[3] || 'content/exports/eng-c/the-future-is-written'));
-const basename=courseMode ? 'english-c-course' : 'the-future-is-written';
+const units=courseMode ? Object.keys(unitMetadata).map(slug=>classRoot+'/'+slug) : [process.argv[2] || 'content/classnotes/eng-c/the-future-is-written'];
+const lessonCount=units.reduce((sum,unit)=>sum+(unitMetadata[path.basename(unit)]?.overviewOnly ? 0 : fs.readdirSync(unit).filter(f=>/^\d.*\.md$/.test(f)).length),0);
+const out=path.resolve(courseMode ? 'content/exports/'+classSlug+'/course' : (process.argv[3] || 'content/exports/eng-c/the-future-is-written'));
+const basename=courseMode ? 'english-'+classSlug.slice(-1)+'-course' : 'the-future-is-written';
 let unitTitle='The Future Is Written';
 let inTable=false;
 fs.mkdirSync(path.join(out,'assets'),{recursive:true});
@@ -31,7 +39,7 @@ let current; let inMaterials=false; let renderingNotes=false; const missing=[];
 const notes=new Map();
 if(courseMode) {
  for(const slug of ['how-to-analyse','cinematic-techniques','flirt-model','ace-model','blooms-taxonomy','rhetorical-situation','rhetorical-devices','modes-of-appeal']) {
-  const file=path.resolve('content/classnotes/eng-c/notes',slug+'.md');
+  const file=path.resolve(classRoot,'notes',slug+'.md');
   const source=fs.readFileSync(file,'utf8').trimStart();
   const frontmatter=source.match(/^---\n([\s\S]*?)\n---\n/);
   const title=frontmatter[1].match(/^title: (.*)$/m)[1];
@@ -111,7 +119,10 @@ function render(n){
   if(target.startsWith('run:materials/') || inMaterials || /\.pdf(?:[?#]|$)/i.test(p.href) || /poetryfoundation\.org|poets\.org|gutenberg\.org|wikisource\.org|wikipedia\.org|jamesmollison\.com|thisamericanlife\.org\/.*transcript/.test(p.href)) return children(n);
   return `\\href{${target.replace(/%/g,'\\%').replace(/#/g,'\\#')}}{${children(n)}}`; 
  }
- if(t==='img') return '\n\\begin{center}'+image(p.src)+'\\end{center}\n';
+ if(t==='img') {
+  if(/(?:youtube\.com|youtu\.be)/.test(p.src)) return `\n\\par\\noindent\\textbf{Video:} ${videoTitle(p.src)}\\par\\medskip\n`;
+  return '\n\\begin{center}'+image(p.src)+'\\end{center}\n';
+ }
  if(t==='iframe') return `\n\\par\\noindent\\textbf{Video:} ${videoTitle(p.src)}\\par\\medskip\n`; 
  if(t==='hr') return '\n\\par\\medskip{\\color{rule}\\hrule}\\medskip\n';
  if(t==='ol'||t==='ul') return `\n\\begin{${t==='ol'?'enumerate':'itemize'}}${t==='ol'&&p.start>1?'[start='+p.start+']':''}\n${children(n)}\\end{${t==='ol'?'enumerate':'itemize'}}\n`;
@@ -130,9 +141,12 @@ function render(n){
  const cls=(p.className||[]).join(' ');
  if(cls.includes('callout-title')) return '\\tasktitle{'+esc(text(n))+'}\n';
  if(/display:\s*flex/.test(p.style||'')) {
- const elems=n.children.filter(c=>c.tagName); return '\n\\noindent\\begin{minipage}[c]{.51\\linewidth}\n'+render(elems[0])+'\\end{minipage}\\hfill\\begin{minipage}[c]{.44\\linewidth}\\centering\n'+image(elems[1].properties.src,'\\linewidth','.4\\textheight')+'\\end{minipage}\\par\\medskip\n';
+ const elems=n.children.filter(c=>c.tagName);
+ const hasImage=x=>x.tagName==='img'||(x.children||[]).some(hasImage);
+ if(elems.length===2 && elems.some(hasImage)) return '\n\\noindent\\begin{minipage}[c]{.48\\linewidth}\n'+render(elems[0])+'\\end{minipage}\\hfill\\begin{minipage}[c]{.48\\linewidth}\n'+render(elems[1])+'\\end{minipage}\\par\\medskip\n';
  }
- return children(n);
+ const content=children(n);
+ return content.trim() ? content+'\n\\par\n' : '';
  }
  if(t==='pre') {
   const code=n.children?.find(c=>c.tagName==='code');
@@ -154,7 +168,11 @@ function render(n){
   inTable=false;
   return '\n{\\small\\setlength{\\tabcolsep}{4pt}\\renewcommand{\\arraystretch}{1.3}\\begin{tabularx}{\\linewidth}{@{}'+ '>{\\raggedright\\arraybackslash}X'.repeat(count)+'@{}}\\toprule\n'+body+'\\bottomrule\\end{tabularx}}\\par\\medskip\n';
  }
- if(t==='tr') return n.children.filter(c=>c.tagName==='td'||c.tagName==='th').map(children).join(' & ')+'\\\\\n';
+ if(t==='tr') {
+  const cells=n.children.filter(c=>c.tagName==='td'||c.tagName==='th');
+  const heading=cells.some(c=>c.tagName==='th');
+  return cells.map(c=>c.tagName==='th' ? '\\textbf{'+children(c)+'}' : children(c)).join(' & ')+'\\\\\n'+(heading?'\\midrule\n':'');
+ }
  if(t==='br') return inTable ? '\\newline{}' : '\\\\';
  return children(n);
 }
@@ -224,19 +242,19 @@ if(courseMode) {
 \vspace{10mm}
 {\displayfont\color{navy}\fontsize{48}{52}\selectfont English C\par}
 \vspace{12mm}
-{\Large Identity\par Voice\par The Future Is Written\par}
+{\Large __UNIT_TITLES__\par}
 \vfill
 {\color{blue}__LESSON_COUNT__ lessons · August–November 2026\par}
 \end{titlepage}
 \tableofcontents
-`.replace('__LESSON_COUNT__',String(lessonCount));
+`.replace('__LESSON_COUNT__',String(lessonCount)).replace('__UNIT_TITLES__',Object.values(unitMetadata).map(m=>esc(m.title)).join('\\par '));
 }
 for(const [chapterIndex,unit] of units.entries()) {
  const metadata=unitMetadata[path.basename(unit)];
  unitTitle=metadata.title;
  if(courseMode) {
   const {cover,description}=metadata;
-  current=path.resolve('content/classnotes/eng-c/notes',path.basename(unit)+'.md');
+  current=path.resolve(classRoot,'notes',path.basename(unit)+'.md');
   inMaterials=false;
   const descriptionSource=fs.readFileSync(current,'utf8')
    .replace(/^---\n[\s\S]*?\n---\n/,'')
@@ -244,11 +262,13 @@ for(const [chapterIndex,unit] of units.entries()) {
    .replace(/^→.*$/gm,'');
   const processor=unified().use(remarkParse).use(remarkGfm).use(remarkRehype,{allowDangerousHtml:true}).use(rehypeRaw);
   const descriptionTree=await processor.run(processor.parse(descriptionSource));
-  const descriptionTex=render(descriptionTree).replace('\\arraystretch}{1.3}','\\arraystretch}{1.15}');
+  let descriptionTex=render(descriptionTree).replace('\\arraystretch}{1.3}','\\arraystretch}{1.15}');
+  if(metadata.courseUrl) descriptionTex+=`\n\\section*{Lessons and materials}\n\\href{${metadata.courseUrl}}{Open the South Africa course on Edaptio}\\par\n`;
   const descriptionPage=`\n\\clearpage\\markboth{${unitTitle}}{}\n\\fancyhead[L]{\\small\\color{blue}${unitTitle}}\n{\\color{blue}\\small CHAPTER ${chapterIndex+1} · UNIT DESCRIPTION\\par}\n{\\displayfont\\color{navy}\\fontsize{30}{34}\\selectfont ${unitTitle}\\par}\\medskip\n\\begingroup\\fontsize{9}{11}\\selectfont\\linespread{1.05}\\selectfont\n\\setlength{\\parskip}{.4em}\n${descriptionTex}\\par\\endgroup\\clearpage\n`;
   tex+=`\n\\clearpage\\phantomsection\\addcontentsline{toc}{chapter}{${chapterIndex+1}. ${unitTitle}}\\markboth{${unitTitle}}{}\\thispagestyle{empty}\n\\fancyhead[L]{\\small\\color{blue}${unitTitle}}\n\\vspace*{12mm}\n{\\color{blue}\\large CHAPTER ${chapterIndex+1}\\par}\\vspace{8mm}\n{\\displayfont\\color{navy}\\fontsize{43}{47}\\selectfont ${unitTitle}\\par}\\vspace{12mm}\n\\begin{center}${image(cover,'\\linewidth','.48\\textheight')}\\end{center}\\vfill\n{\\large ${description}\\par}\\clearpage\n`;
   tex+=descriptionPage;
  }
+if(metadata.overviewOnly) continue;
 const files=fs.readdirSync(unit).filter(f=>/^\d.*\.md$/.test(f)).sort();
 for(let i=0;i<files.length;i++){
  inMaterials=false;
@@ -297,10 +317,14 @@ if(notes.size) {
  renderingNotes=false;
 }
 tex+='\n\\end{document}\n';
+tex=tex.replaceAll('English C',className).replaceAll('→','\\ensuremath{\\rightarrow}');
+if(fs.existsSync(path.join(out,'assets/fonts/NotoSans-Regular.ttf'))) {
+ tex=tex.replace('\\setmainfont{Noto Sans}','\\setmainfont{NotoSans}[Path=assets/fonts/,Extension=.ttf,UprightFont=*-Regular,BoldFont=*-Bold,ItalicFont=*-Italic,BoldItalicFont=*-BoldItalic]');
+}
 fs.writeFileSync(path.join(out,basename+'.tex'),tex);
 if(missing.length) throw Error('Unresolved links: '+missing.join(', '));
-for(let i=0;i<3;i++) {
+for(let i=0;i<3 && !process.argv.includes('--tex-only');i++) {
  try { execFileSync('lualatex',['-interaction=nonstopmode','-halt-on-error',basename+'.tex'],{cwd:out,stdio:'pipe'}); }
  catch(error) { console.error(error.stdout?.toString()); throw error; }
 }
-console.log(path.join(out,basename+'.pdf'));
+console.log(path.join(out,basename+(process.argv.includes('--tex-only')?'.tex':'.pdf')));
